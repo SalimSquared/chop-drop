@@ -432,7 +432,7 @@ func _build_ui ( ) -> void :
  next_label . visible = false
  next_label . horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
  next_visual = Visual . new ( )
- next_visual . z_index = 11
+ next_visual . z_index = 0
  next_visual . position = Vector2 ( 551.5 , 64 )
  add_child ( next_visual )
  hud = Control . new ( ) ; hud . name = "ResponsiveHUD" ; hud . mouse_filter = Control . MOUSE_FILTER_IGNORE

@@ -88,6 +88,8 @@ name="iOS Simulator"
 platform="iOS"
 runnable=false
 export_filter="all_resources"
+include_filter=""
+exclude_filter=""
 script_export_mode=2
 [preset.0.options]
 application/app_store_team_id="9ZM937749B"
@@ -139,7 +141,9 @@ for stage in initial settings new-run-confirm guide collection-left collection-r
   sleep 1
  done
  test "$ready" = 1
- xcrun simctl io "$DEVICE" screenshot "out/evidence/ios-$stage.png"
+ case "$stage" in
+  initial|settings|guide|loss) xcrun simctl io "$DEVICE" screenshot "out/evidence/ios-$stage.png";;
+ esac
  printf '%s' "$stage" > "$(dirname "$STATE_FILE")/ios-capture-command.txt"
 done
 for attempt in $(seq 1 30); do
