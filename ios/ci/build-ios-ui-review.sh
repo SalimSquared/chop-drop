@@ -45,12 +45,16 @@ mkdir -p "$TOOLS/blank"
 "$GODOT" --headless --path "$TOOLS/blank" --main-pack "$ROOT/out/recovered/proof/chop-drop-current-complete.pck" --script "$ROOT/out/recovered/proof/probe_current_ui_logic.gd" -- --test-mode --economy-test
 cp -R out/recovered/game out/port
 cp -R ios/game/. out/port/
+# Retain original config as evidence, but load the editable iOS project settings.
+cp out/port/project.binary out/evidence/original-release-project.binary
+rm out/port/project.binary
 python3 - <<'PORTPY'
 import hashlib,json,pathlib
 for name,digest in json.loads(pathlib.Path('ios/SOURCE_OVERLAY_MANIFEST.json').read_text()).items():
  assert hashlib.sha256(pathlib.Path(name).read_bytes()).hexdigest()==digest,name
 print('iOS source overlay integrity verified')
 PORTPY
+"$GODOT" --headless --path out/port --script "$ROOT/ios/ci/check_project_settings.gd"
 "$GODOT" --headless --path out/port --script "$ROOT/ios/tests/test_ios_adapters.gd" -- --test-mode
 "$GODOT" --headless --path out/port --export-pack 'iOS Port Source Proof' "$ROOT/out/ios-source-proof.pck"
 "$GODOT" --headless --path "$TOOLS/blank" --script "$ROOT/ios/ci/verify_port_scripts.gd" -- "$ROOT/out/ios-source-proof.pck" "$ROOT/ios/ci/EXPECTED_FORK_SCRIPT_OUTPUTS.json"

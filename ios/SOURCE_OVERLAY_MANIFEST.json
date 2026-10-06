@@ -1,7 +1,8 @@
 {
   "ios/ci/EXPECTED_FORK_SCRIPT_OUTPUTS.json": "3683e271f30906f68ace72c5cc9bdfc93f836af15546d68b8b0979be3ea05bf6",
-  "ios/ci/build-ios-ui-review.sh": "38b14eb27dcc1fcf6b797c05d25ee6db354cc58df7c29480478506605df661c4",
+  "ios/ci/build-ios-ui-review.sh": "6f162ca82cbb8f33fb55297ad4215d44bf01515117aa60be85cfbb1a3ca91aa7",
   "ios/ci/build_port_packs.gd": "595b4067932bb6f3d9b450ab1e34306afcdea56c590053f855c1497eac037912",
+  "ios/ci/check_project_settings.gd": "1dd3f99cd846af01f8625e2c95da7cb0227ef5de40635d14e7279545150bdf1a",
   "ios/ci/compiled-paths.json": "554810e584a706ee75eebf22337306bb848c3928ed783e1464ade4fa2728584f",
   "ios/ci/probe_current_ui_logic.gd": "7fdb94d9a7636aeb758efc416c0ccd4c003ace3c3317a5814e64bdc8e1047dee",
   "ios/ci/save_port_settings.gd": "b74483f166326addaf5aed59fb8b83915265eac415f3b004fd2c2d79912dd168",
