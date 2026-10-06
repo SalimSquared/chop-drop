@@ -84,7 +84,7 @@ PY
 test -f out/ios/ChopDrop.xcodeproj/project.pbxproj
 cp out/recovered/proof/chop-drop-current-complete.pck out/ios/ChopDrop.pck
 shasum -a 256 out/ios/ChopDrop.pck
-xcodebuild -project out/ios/ChopDrop.xcodeproj -scheme ChopDrop -configuration Release -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' -derivedDataPath "$ROOT/out/DerivedData" CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO build
+xcodebuild -project out/ios/ChopDrop.xcodeproj -scheme ChopDrop -configuration Release -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' -derivedDataPath "$ROOT/out/DerivedData" ARCHS=x86_64 ONLY_ACTIVE_ARCH=YES CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO build
 APP="$ROOT/out/DerivedData/Build/Products/Release-iphonesimulator/ChopDrop.app"
 test -d "$APP"
 # Simulator-only ad-hoc signature uses no certificate, key or Apple account.
