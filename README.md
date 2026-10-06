@@ -13,3 +13,5 @@ Source archive SHA256: `b2c6001ed7a1d486778501bcc3b20711b0322c76e1abfc666680ea94
 Complete pack SHA256: `8c04ffab73f561bf7412f0d75e98f964b422f843082a48764c7f7724eab92918`
 
 See `ci/BUILD_PLAN.txt` and the archive's README and proof files for details.
+
+The first cloud iOS simulator run succeeded. The `ios/` overlay is a separately modified fork with built-in motion/haptic adapters and targeted UI polish. Its manual visual-review workflow captures Settings, help, collection ends, loss, and simulated interruption/resume. See `ios/README.md` for proof boundaries and capture exclusions.

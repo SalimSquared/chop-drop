@@ -1,0 +1,26 @@
+name: iOS visual review
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: chop-drop-ios-ui-review
+  cancel-in-progress: true
+jobs:
+  simulator:
+    runs-on: macos-26-intel
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Verify fork and render targeted iPhone screens
+        run: bash ios/ci/build-ios-ui-review.sh
+      - name: Save bounded visual review evidence
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: chop-drop-ios-visual-review
+          path: out/evidence/
+          retention-days: 1
+          if-no-files-found: warn
