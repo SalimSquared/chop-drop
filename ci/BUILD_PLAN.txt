@@ -1,0 +1,28 @@
+Chop Drop cloud iOS build preparation
+
+This preparation uses the verified current October 6 release. It does not use the October 2 gameplay baseline or the user's unavailable Mac.
+
+Source: Chop-Drop-Current-Source-Recovery-20261006.zip
+SHA256: b2c6001ed7a1d486778501bcc3b20711b0322c76e1abfc666680ea945a1965b6
+Library ID: libfile_f3b20e2f492c8191b8d25f6c19b45063, version 2
+Complete pack: proof/chop-drop-current-complete.pck
+SHA256: 8c04ffab73f561bf7412f0d75e98f964b422f843082a48764c7f7724eab92918
+
+Execution gate: verify SalimSquared's actual included GitHub Actions allowance, remaining usage and a no-extra-spend route before dispatch. No paid or larger runner may be used. Source upload to private SalimSquared/chop-drop is approved. Signing credentials are not approved.
+
+First bounded job: manual dispatch only, one standard macos-26 runner, 20-minute hard timeout, read-only repository permissions, no stored checkout credentials, one-day artifact retention. Verify the downloaded official engine is exactly 4.7.2.stable.official.ed1daf0bf. Recheck source/archive integrity and all 32 source-to-token comparisons. Generate an Xcode project with Godot's export_project_only option, replace its test export pack with the verified complete current runtime pack, and build Release for the iOS Simulator with CODE_SIGNING_ALLOWED=NO and no provisioning updates. Capture only the dedicated simulator game, plus build/version logs. No Apple sign-in credentials, API keys or private keys enter the job.
+
+Official toolchain URLs observed on Godot's matching release archive:
+https://downloads.godotengine.org/?version=4.7.2&flavor=stable&slug=macos.universal.zip&platform=macos.universal
+https://downloads.godotengine.org/?version=4.7.2&flavor=stable&slug=export_templates.tpz&platform=templates
+https://godotengine.org/download/archive/4.7.2-stable/
+
+Reference documents:
+https://docs.godotengine.org/en/stable/classes/class_pckpacker.html
+https://docs.godotengine.org/en/stable/tutorials/export/exporting_for_ios.html
+https://raw.githubusercontent.com/godotengine/godot/4.7.2-stable/editor/export/editor_export_platform_apple_embedded.cpp
+https://github.com/actions/runner-images/blob/main/images/macos/macos-26-Readme.md
+
+Next validation after that baseline: rendered current menu/collection/drop-guide appearance, responsive safe areas, save/resume, touch controls and performance. The original Android custom accelerometer bridge is absent on iOS, so phone shake needs an iOS implementation and device checks; the existing touch alternative remains available. Simulator checks cannot establish real-device motion/haptics. Keep first release ad-free without advertising native modules, IAP or accounts. Use the already-approved opaque 512px store art as the export icon input; Godot's official exporter can generate the required iOS icon sizes. A final store-ready icon and actual iOS screenshots still need validation.
+
+Release identity: verified Individual Apple team 9ZM937749B, Salim Salim. A simulator build can use a provisional ng.kasu.chopdrop identifier; Apple bundle-ID availability and store app creation have not been verified. Distribution signing and App Store submission remain separately gated.

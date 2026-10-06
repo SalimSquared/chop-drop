@@ -1,0 +1,26 @@
+name: Current game iOS simulator proof
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: chop-drop-ios-simulator
+  cancel-in-progress: true
+jobs:
+  simulator:
+    runs-on: macos-26
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Build current game without Apple signing credentials
+        run: bash ci/build-ios-simulator.sh
+      - name: Save bounded simulator evidence
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: current-game-ios-simulator-evidence
+          path: out/evidence/
+          retention-days: 1
+          if-no-files-found: warn
