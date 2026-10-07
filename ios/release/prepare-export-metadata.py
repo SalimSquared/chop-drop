@@ -2,14 +2,19 @@
 """Remove unused native-purpose strings from the export shell, not game resources."""
 import pathlib
 import plistlib
+import re
 
-candidates=[]
-for path in pathlib.Path('out/ios').rglob('*Info.plist'):
-    info=plistlib.loads(path.read_bytes())
-    if info.get('CFBundleIdentifier')=='ng.kasu.chopdrop':
-        candidates.append((path,info))
-assert len(candidates)==1, 'Could not identify the main exported app Info.plist'
-path,info=candidates[0]
+root=pathlib.Path('out/ios')
+project=(root/'ChopDrop.xcodeproj/project.pbxproj').read_text()
+# Godot4.7.2 retains Xcode build-setting placeholders in this source plist.
+# Select the exact path referenced by the exported target, then validate the
+# expanded bundle identity separately after Xcode builds the app.
+plist_paths=set(re.findall(r'\bINFOPLIST_FILE\s*=\s*"([^";]+)"\s*;',project))
+assert plist_paths=={'ChopDrop/ChopDrop-Info.plist'}, 'Unexpected target Info.plist reference'
+assert re.search(r'\bPRODUCT_BUNDLE_IDENTIFIER\s*=\s*"?ng\.kasu\.chopdrop"?\s*;',project), 'Unexpected target bundle ID'
+path=root/'ChopDrop/ChopDrop-Info.plist'
+info=plistlib.loads(path.read_bytes())
+assert info.get('CFBundleIdentifier') in ['$(PRODUCT_BUNDLE_IDENTIFIER)','ng.kasu.chopdrop'], 'Unexpected source plist bundle identity'
 unused=[
  'NSCameraUsageDescription','NSMicrophoneUsageDescription',
  'NSLocationWhenInUseUsageDescription','NSLocationAlwaysAndWhenInUseUsageDescription',
