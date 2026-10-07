@@ -27,6 +27,9 @@ jobs:
         env:
           ASC_UPLOAD_PRIVATE_KEY: ${{ secrets.ASC_UPLOAD_PRIVATE_KEY }}
         run: test -n "$ASC_UPLOAD_PRIVATE_KEY"
+      - name: Build exact approved shipping device archive
+        working-directory: release-source
+        run: bash ../ios/release/prepare-testflight-build.sh
       - name: Create approved one-build signing key and public CSR
         working-directory: release-source
         run: bash ../ios/release/prepare-ephemeral-signing.sh
@@ -37,9 +40,6 @@ jobs:
           path: release-source/out/public-signing-request/
           retention-days: 1
           if-no-files-found: error
-      - name: Build exact approved shipping device archive
-        working-directory: release-source
-        run: bash ../ios/release/prepare-testflight-build.sh
       - name: Receive and verify public certificate and app profile
         working-directory: release-source
         env:

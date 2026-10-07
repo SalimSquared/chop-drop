@@ -5,7 +5,7 @@ ROOT="$PWD"
 RELEASE_CI="$(cd "$(dirname "$0")" && pwd)"
 test "$(git rev-parse HEAD)" = 6427f60a1e122805aa895f272d30258704d6cd17
 TOOLS="$RUNNER_TEMP/chop-drop-tools"
-mkdir -p "$TOOLS" out/evidence out/ios
+mkdir -p "$TOOLS/blank" out/evidence out/ios
 exec > >(tee out/evidence/build.log) 2>&1
 test "$(uname -s)" = Darwin
 xcodebuild -version
