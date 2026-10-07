@@ -19,7 +19,11 @@ openssl pkcs12 -export -inkey "$SIGNING_DIR/distribution.key" -in "$SIGNING_DIR/
   -out "$SIGNING_DIR/identity.p12" -passout "file:$SIGNING_DIR/keychain-password"
 security import "$SIGNING_DIR/identity.p12" -k "$KEYCHAIN" -P "$KEYCHAIN_PASSWORD" -T /usr/bin/codesign -T /usr/bin/security >/dev/null
 security set-key-partition-list -S apple-tool:,apple:,codesign: -s -k "$KEYCHAIN_PASSWORD" "$KEYCHAIN" >/dev/null
-security list-keychains -d user -s "$KEYCHAIN"
+python3 - "$KEYCHAIN" "$SIGNING_DIR/original-keychains.txt" <<'PY'
+import pathlib,shlex,subprocess,sys
+existing=shlex.split(pathlib.Path(sys.argv[2]).read_text())
+subprocess.run(['security','list-keychains','-d','user','-s',sys.argv[1],*existing],check=True)
+PY
 mkdir -p "$HOME/Library/MobileDevice/Provisioning Profiles"
 cp "$SIGNING_DIR/ChopDrop.mobileprovision" "$HOME/Library/MobileDevice/Provisioning Profiles/$PROFILE_UUID.mobileprovision"
 export SIGNING_IDENTITY="$IDENTITY" SIGNING_PROFILE_UUID="$PROFILE_UUID"
