@@ -1,0 +1,1730 @@
+{
+  "files": [
+    {
+      "original_identical": true,
+      "path": ".godot/exported/133200997/export-c2a7af834e91ff64325daddf58e45dc0-game.scn",
+      "sha256": "8e3611cbf2de11e0ac12c23706acd3e827741eccef7fb3e01fdf4510c3108bd6",
+      "size": 692.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/global_script_class_cache.cfg",
+      "sha256": "4607a8e0e004401118b10df01172db26f154408fb83bd8408da7b5312ebb348f",
+      "size": 4288.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/Nunito.ttf-9a0d659c7c014361f3d844547f0a9ee8.fontdata",
+      "sha256": "6a82769ccd2ba0993d851c743bfa135954151aced75b1875e5d624a000f9d451",
+      "size": 150578.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/batch.svg-2a9e6a5cf6797bfcce2a7ef1c0dc57dc.ctex",
+      "sha256": "4e28159db8c78d6d5736945ccf14c97dde36561cd8e78b6cc952558e5ce2d8f0",
+      "size": 526.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/clear_small.svg-d4eb5c90e9e6b55d1bcf58dd77e29228.ctex",
+      "sha256": "084096c9c6309b69702df84b778fda8e72e83e54d5502e84b47735e0a2ae9895",
+      "size": 2100.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/cowrie.svg-522a8b799c8d7c7bfe3c3e29b47a0777.ctex",
+      "sha256": "d05cdf41a2427a0988dca924b3e8de8eb0b654e65417b9302561c236f3711f78",
+      "size": 7306.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/cowrie_ui.png-a9acb1eeea7fb13a6d0695334b9575c3.ctex",
+      "sha256": "73390f83763c52e9701edb923209171b12ab9c4d4102b3cd8fb61a2a737409cf",
+      "size": 24902.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/drop_pop_v001.wav-b4f95a44d1be37dbab261c166effbd48.sample",
+      "sha256": "bc86ec20b8436984dd0981d3f64f27d214426c8678ed0f7881afb143ddfd398c",
+      "size": 1907.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/feast_pop_v001.wav-3d2f7b207dc87c541eb7815b3e06a727.sample",
+      "sha256": "c0b6fad67f3e011f6851cab03d6af36a8f393d6ce78fe41ea0e2b9d1b2d16051",
+      "size": 7179.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/flick.svg-401a60354a1796d4072f7d7e6858b893.ctex",
+      "sha256": "2bc0252ac60137770f44befa92f9dc2259af5b8bbb8245beedd1c63919ed595b",
+      "size": 4630.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/flick_badge.png-80538295d1ba28c6ac74d82d4f31e1e7.ctex",
+      "sha256": "10d619531f5715cdd1f5dd4e0bdb7468771ae300bcd783ecd1b77a428b031724",
+      "size": 17036.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/flick_hero.png-6ae5a9da7942ac30864e6b1606ba07ab.ctex",
+      "sha256": "52a9e5122de24e87dad6a1391b62e5fedac98aa8f9ad54e07e8fcd2c6f7fd3f4",
+      "size": 86872.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/food_akara_auth_v002.png-6df168139b541292314dc3552c850119.ctex",
+      "sha256": "169ca1398898c2fa48af802d7c018c37676fcd5460798926198a1c30986c3e40",
+      "size": 64328.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/food_akara_auth_v003.png-880d059a57523472cd4dc3ccee4668ed.ctex",
+      "sha256": "4dc82e2a557a810369c82335bc6f7bbb8913232d1b05b57021ffd705d4e343b4",
+      "size": 68836.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/food_akara_body.png-4612a77b41cf88b362d543724dc42438.ctex",
+      "sha256": "16e0472b17b689df81adc3596e2d89841bfd2e40af13c3b6f68b6557ad8b5a85",
+      "size": 78036.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/food_dodo_auth_v001.png-89eec21cdee6a1ea0eb6f0217df7ff94.ctex",
+      "sha256": "1da08d43979dd49ad8fdf92ab9d0c673a83ce88a8e0cab35a1803c5db8299a35",
+      "size": 78930.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/food_dodo_body.png-2537febf64db7d5005153c0c9cecea26.ctex",
+      "sha256": "451c080def28b06f3be8c0f21dfbbe5b4e8b04997871c74244416be1693f2dda",
+      "size": 89908.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/food_eba_auth_v002.png-8155e71c23b8215e06a1bcfb900986b9.ctex",
+      "sha256": "ea258760dedfab399578b9b154a19292eacdf9547987cfddc8d9789fc4917240",
+      "size": 163966.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/food_eba_auth_v003.png-fa9eb7afa54bfb4cdbfc44c8b2111a65.ctex",
+      "sha256": "889d02c31cb8713e81ba40d4d21011ff7b8def5687fd7223eac64e5c8a8012ac",
+      "size": 208452.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/food_egg_roll_auth_v002.png-19d444ad4a14e32eaf23b90611183f1d.ctex",
+      "sha256": "75623345f7efe55238af43bcfabacb898ed856cd198a2b1cf8d89dd145f5e9f2",
+      "size": 233738.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/food_garri_auth_v002.png-fbced2318b98945fcb914d941e54b2fd.ctex",
+      "sha256": "593c1d8071c94409d3b7080ae5679fba77fbea3f0976c72e550bdeb2dc527042",
+      "size": 61134.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/food_garri_auth_v003.png-9f63f78ee37677dfae9fb942c61525e8.ctex",
+      "sha256": "1da1339d94b8288bc223173319f40aa6c8d06f4df0a8af2dec0d2475ce6e1183",
+      "size": 58494.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/food_garri_body.png-d8dfaa4a9ae59bcd20b3f9b96711d679.ctex",
+      "sha256": "2dee2c852c1f4e1b1d5838eb0e2153998b1e5705099bd908f16e586b67e3886a",
+      "size": 64602.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/food_groundnut_auth_v003.png-9362b6cc11c7d95c9c6363733ba46875.ctex",
+      "sha256": "fad93c5fd862941a673b012363c2bb6b2d6a42a32d6dff6b9b8acd9d43ea590b",
+      "size": 61298.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/food_groundnut_auth_v004.png-df7b5da4e4614d9a2a12f0d5acc90dcf.ctex",
+      "sha256": "44cf7ef83ebd29d0fcedb7495abfb558f6cb847876a07f6485eb64489927651a",
+      "size": 46628.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/food_groundnut_auth_v005.png-69f1e2c40bfce11d034bef77ec0e3d0b.ctex",
+      "sha256": "a3f2dc041b8f1e2102b47cae81c8105a99d90d350863759e997f912e445d0b7e",
+      "size": 46584.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/food_groundnut_body.png-0a3de274bd5d466259d942407600c6b1.ctex",
+      "sha256": "8f3495344bea5d942736419a34b32198ebd089524714723464a3d8d77d366cf7",
+      "size": 52488.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/food_groundnut_body_v002.png-a64b99e8114ed3375c7cbbee5fd7fca1.ctex",
+      "sha256": "89066d0da1f8a78ff39146f6343852c939594ee59fc03ea62eb8161df8074d08",
+      "size": 58826.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/food_jollof_rice_ball_auth_v001.png-03bb408861ccd518ce3af4b4ed39c343.ctex",
+      "sha256": "5831ccefe58ec2c7c687c6258083490f5b0420a5bd14f42c2dc9f1d176c4d6b8",
+      "size": 249392.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/food_jollof_rice_ball_auth_v002.png-2842a2e5a6bed2e7965218737eb9863f.ctex",
+      "sha256": "38d235360be9173f9ed0a5bb030c084271b280974c18d70b2c472ea93cc71d88",
+      "size": 276442.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/food_jollof_rice_ball_body.png-38635305e10893d3e24de07e82a64d7e.ctex",
+      "sha256": "945aacf40735522b09cb19b59d32463aa3ae3805d26955fba6a3e79077e0f06b",
+      "size": 285714.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/food_masa_auth_v001.png-1a1c10e586641de5d0e90bcaa2c9893f.ctex",
+      "sha256": "76a7590d3c71c4bbf9096a84ac23f9542afca972827e8b7dcd8ed85d359c9aa7",
+      "size": 223344.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/food_moi_moi_auth_v001.png-8a3645c3dac485c09ec0a99414460bab.ctex",
+      "sha256": "73ade9bc27f8d443fd5154d3df6b1f812f89b60b046c7aa69bfcebf662ae10ea",
+      "size": 230036.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/food_moi_moi_body.png-1502a19ecdc7c30ea3ba8296594d9929.ctex",
+      "sha256": "92aa872c5ee55536a4fba86151701998909d1a1b02ddf024378bfcf534b9c2f5",
+      "size": 256034.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/food_nigerian_feast_ball_auth_v001.png-cf7de9e331711f9ba096f2e50ee0fab2.ctex",
+      "sha256": "c685ef264556885f5ef24f754231897583822bb2ac02efa269afcdb7b0cb8972",
+      "size": 276132.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/food_pounded_yam_auth_v002.png-f4eeab259ed9a48eebf8da6d5dff8c0d.ctex",
+      "sha256": "d9d4e52bbc6ca772a6815e01bca69d8761de36aa3c08c5cab074679bf33fb17f",
+      "size": 144600.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/food_pounded_yam_auth_v003.png-9658e6de9be963b16d12b05b8913faa4.ctex",
+      "sha256": "aa86f8901b97c3a11ec45fe2852aa1b6cb253820b63dd7087986e93badf3dcf7",
+      "size": 154306.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/food_puff_puff_blink_v001.png-1faf8fe6c26958e587da775ac90a7793.ctex",
+      "sha256": "6408ec0fedf42a519671b0aec3e2f60b1d173e1c887e8776c506a65c0d0148bd",
+      "size": 71874.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/food_puff_puff_body.png-8265663bcef80cc3efe7ebe0f689a857.ctex",
+      "sha256": "4cb102b29d3bae30ca6aaaaabc831eda26d14aa53ec5e9ef15ff60c4f666cd73",
+      "size": 70322.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/food_suya_ball_auth_v001.png-0156d2010c2ba8638c0e0b3744b93370.ctex",
+      "sha256": "8ed4386d15ea456009342c97b579b41cad9c7661a0e533d8f039e9bc2e9a32dc",
+      "size": 273078.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/food_suya_ball_auth_v002.png-827a8e4975985f36a6c412b1362bbf20.ctex",
+      "sha256": "d0301a7647d5395632211c959e120677132eba4c5160621dd07af449ddb3eacb",
+      "size": 309452.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/food_suya_ball_auth_v003.png-8a62eed6c04644ef4189e67896ae44c8.ctex",
+      "sha256": "112ce5b1d21c4a5ae200d8629d2a98a03fd518ae717ddd44eef9356af49adbbe",
+      "size": 289232.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/game_bubble_pop.ogg-1c409e79cfc14000bf20faeecb6a2055.oggvorbisstr",
+      "sha256": "5b88c737f9cbeb3c64b40ff90d052da7dc36344ce9555c68ab85c82b821ebf97",
+      "size": 9392.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/gold_button.svg-ebc4a514033bac8b1148d6d6882798d0.ctex",
+      "sha256": "07a212983f2050cbe3d68fdf562d7b2c0830ab7ecc21134f8100b105a7adbd0e",
+      "size": 3404.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/guide_hand.svg-318925f315959363d389497a1d62ae5b.ctex",
+      "sha256": "bca02c3aa4d61569d8c6f9991a6d8c95f315d90fb765a8eca165281b6a293943",
+      "size": 8154.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/impact_pop_v001.wav-e89b573f0df2c6e70240a140ab4b23b0.sample",
+      "sha256": "64181624e614711fd81304233148d3054a324e8b60d007588952daf02806ff03",
+      "size": 1995.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/ingame_wordmark.png-b6d2ac5d04ea4f5eb39db252c3c72f16.ctex",
+      "sha256": "4f2f8f6fe1d772257771ac5b2258f631f87b52708e1833c3f15de6a173848279",
+      "size": 85468.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/jollof_bounce.ogg-18d8b2bf3afe1feadd9461011de79374.oggvorbisstr",
+      "sha256": "a0a3090e84dc3c02106ba27370853befd9d9ac06e35f100e6e05ca39df58baf6",
+      "size": 1069855.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/merge_b_pop_v001.wav-a1b967ffa1daed42e2a53a735c512e9c.sample",
+      "sha256": "62f36fcb1fda17630acff4f5e8c32e146b059b5ca0bb63d10defa53449913d21",
+      "size": 3339.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/merge_c_pop_v001.wav-e054cbfa7babf6b0f7bc1a5000cb27ee.sample",
+      "sha256": "b535c6871a37b2cb4b12cb484da433293cc48e794ba6af305ffa9e39bb588b12",
+      "size": 3427.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/merge_pop_v001.wav-41510073aee8d792b0d3807a567b8ddc.sample",
+      "sha256": "534cbab6dad6dc0a1da482d6b39cb11e19d29c57f2c8a04f4c8580503460c3ce",
+      "size": 3339.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/mortar_interior.png-d7222be1e793f40fbf22aec51baad320.ctex",
+      "sha256": "2ee8a30923f2dcfb70126a079feafa695a4d1750ffb015ba81deec98c4543e12",
+      "size": 196988.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/mortar_skirt.png-4583e08ec24f93d72900aa16c9fdb9f0.ctex",
+      "sha256": "050309e4fd968a78de352312462238931572c86a7db58fc5f03c9a396c98ee61",
+      "size": 543786.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/mortar_wall.png-56abd9bde5ad09cfdd49a77ee9d4148b.ctex",
+      "sha256": "319fad7f0b1efd9728c2f713920441eff2b5956956dab0f00989fe8717559a5b",
+      "size": 98150.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/options.svg-f64b5715adada490e84463f9553f36b4.ctex",
+      "sha256": "bee61b2aadd3101a148a284d6933b359bf21bea7f38906387754723054dfa6ce",
+      "size": 2788.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/pair_up.svg-5cc449194aa915f9303746a520bbb76c.ctex",
+      "sha256": "e4ef9be0d4f9c05177f838939cf76cd763a85f7a7617b5318b4a4ee92f1377e1",
+      "size": 1246.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/power_pop_v001.wav-827fe3e6de0204f6f16bb0ac6b06fae5.sample",
+      "sha256": "3d887f3a575d2f27ac8a91d2fb5834d91eecb8eadc71142c488262f24e2eea49",
+      "size": 4691.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/power_shell.svg-8eca77508d9f57787c03ea50c3a5f6b5.ctex",
+      "sha256": "e11cb7cd3521fa33cc188b0dedd11a088426ea30e5f23440605cf44fef43cdec",
+      "size": 9634.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/power_shell_empty.svg-86d2a0f2dcfbc407645baacde31da7b8.ctex",
+      "sha256": "4b4f3ec79059d1d755564bb1c6a741fac7bee48fbd5584210f108b41122b2d9c",
+      "size": 6930.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/remove_one.svg-293c5d8d3bf07d74869432822e98b9bc.ctex",
+      "sha256": "f9162a3c40bdc385e79be1f14cc7e20ba0cd8d3588d0a092ca3ac69fc2b722b5",
+      "size": 2552.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/restart.svg-fa2b4a537f651ba20f5969748b399ab7.ctex",
+      "sha256": "52f2db194c6bac6f74663d0bacf8f5098d782be61fbe110974ad3074b0307b30",
+      "size": 2236.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/run_trophy.svg-a79ab88cd91c2dcc492bc901b1ed05b2.ctex",
+      "sha256": "3d708492bb19bc6425ef793090cb45d74d1d6c414df6c4349879223797e47f2e",
+      "size": 23912.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/scoop_pour.svg-b15f8b47ae2cf0c39b538a594c8c7df6.ctex",
+      "sha256": "d8ed2b8fdafc440c9b088b1eac81793abc95d061fd6687b2961522bb04643024",
+      "size": 5792.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/shake.svg-855c8fd55f0dd997a4a3ce67bf813bb5.ctex",
+      "sha256": "8747fabd50afbc9d8dfbb4a454ddad62dbe2308b9cc9c7dd4ce349b0015299c9",
+      "size": 3628.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/shake_hand_phone.png-d5de5966f9c5c530242cb2d721eb430c.ctex",
+      "sha256": "912f04810908bd2dba6c1e37142e4e62b0a3ab6cccc691772af06d5fab4e708e",
+      "size": 1011656.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/shake_new.svg-858824cd485596c18be4ee06ced3a12b.ctex",
+      "sha256": "714be0c7145ae3c7290381cd1080901a4fe1e3a7d88b75ba98902338b7a9220a",
+      "size": 7192.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/sound.svg-42cef2638d8d720e1c6fd6ed858b1a17.ctex",
+      "sha256": "f2ca76956343f2548e12b6aa8a58a1f930c0702af576f0eafc45471d25ebd5b0",
+      "size": 1882.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/sound_off.svg-3d9372042bebb60f82c6e283230ae926.ctex",
+      "sha256": "b50cc926cf645ba637e1adb57b2d39e986d2b96d9d00995dcb8249a3ce7f13f0",
+      "size": 1522.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/spoon_transfer.svg-f95b4815263ea46d556da0b55c269963.ctex",
+      "sha256": "98483f8f744643afeeaa47c5bcb504f7a21ce494fa8723b4412dc94381b4d332",
+      "size": 17188.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/swipe_hint.svg-9813bbedcd0d91eeb2253bb4c2e381a4.ctex",
+      "sha256": "5a7918013c04e7b054313401e1d2d7d01a7d80d0a142165accd24d95460b9a40",
+      "size": 13188.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/two_course.svg-936d3e1010627879efd1107f4404c12b.ctex",
+      "sha256": "3480b789c46625397f773d314fd7b933bd6ccca830adc474a477d79b2d4df058",
+      "size": 702.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/ui_pop_v001.wav-3676f65b2268cd0029398da48488fa99.sample",
+      "sha256": "81dc3bfcd10a0bf05cfe6cc486a6e678e7ef9e80b58fe35f965e729796c9ecae",
+      "size": 1203.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/upgrade.svg-cc3d5fd60439f93e31e33e4d16995abe.ctex",
+      "sha256": "4697fe75cffab2155b878b9a004b8987df5c1138a5dfa74486e8ab9e235ba638",
+      "size": 1596.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/utility_shell.svg-8f91fcb29519be5fce079b2b2b623688.ctex",
+      "sha256": "17cec04852617fccfe1cb32c986894d330eb0a042181eddd615f360c3359744b",
+      "size": 5758.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/vessel_front_v002.png-53b798c60c6566ecdb5df66fc517ce22.ctex",
+      "sha256": "c3fafcfa330e7478cc0d2192ad0d7d08e06c1930e975941493078faec31e0bb2",
+      "size": 707140.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/vessel_front_v003.png-6b44a6023542926995469622fb9a5835.ctex",
+      "sha256": "d2025c86e100e2cb196cfb7859800c4703aa65c203c6a413d45939f8389cf952",
+      "size": 646702.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/vessel_left_v002.png-f6f948dcf25b831a780511fcc1fbf2c5.ctex",
+      "sha256": "22364c3f0aec4be8cd80ce83e5db24b4d9c982fd84a94e59929cfda67afce98e",
+      "size": 35270.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/vessel_rear_v002.png-7aaceb6d1fb0e2b0962458e83f2e5ba8.ctex",
+      "sha256": "2874c6acc10e90a114062139f22abcc7c7615e00da5fa338293f18ecdfac0a82",
+      "size": 462686.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/vessel_right_v002.png-6deaeb303d58004986991d54f291e2e7.ctex",
+      "sha256": "616bd2e181a9ef14ddb73fa22a9130873ab09f1eb40c17d50ad2e6c30621d45c",
+      "size": 35554.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/imported/warning_pop_v001.wav-0d109cd73c6c590984f8cec6b39ea9b4.sample",
+      "sha256": "44d0217a9d4e4a9955b10e86273224db9ff01d654d93e099958d1ee35ff66c32",
+      "size": 2547.0
+    },
+    {
+      "original_identical": true,
+      "path": ".godot/uid_cache.bin",
+      "sha256": "e394491fae9f212a245886297eaea884c13bcd4598c38a3b9fd9cca5086be8c9",
+      "size": 5328.0
+    },
+    {
+      "original_identical": true,
+      "path": "_cl_",
+      "sha256": "d1074de3d76a1aa6a8b2635cb2b6c9856870a46ff0a995dc71ecf483f721cd6f",
+      "size": 94.0
+    },
+    {
+      "original_identical": true,
+      "path": "addons/chop_motion/export_plugin.gd.remap",
+      "sha256": "1ea80c198d61b6bcff85ff1d20660fb305ab8438387f0cb581e32d09bca358f2",
+      "size": 59.0
+    },
+    {
+      "fork_script": true,
+      "original_identical": true,
+      "path": "addons/chop_motion/export_plugin.gdc",
+      "sha256": "b1770c9629e2937c942667d896e2c587dabefb521a32fa2df554bb1395310bf3",
+      "size": 654
+    },
+    {
+      "original_identical": true,
+      "path": "addons/chop_rewarded/export_plugin.gd.remap",
+      "sha256": "3185d37b457cc43472d954883cb2d8473480a57049f9d55237c6de55b3ab2b87",
+      "size": 61.0
+    },
+    {
+      "fork_script": true,
+      "original_identical": true,
+      "path": "addons/chop_rewarded/export_plugin.gdc",
+      "sha256": "576c756122b5fcf3ae027efb4fe723c170f81f1311ce0d6c952e9b3663967616",
+      "size": 879
+    },
+    {
+      "original_identical": true,
+      "path": "assets/audio/SOURCE_LICENSES.json",
+      "sha256": "ac22ff45f391a652ec74d1b588f2b5392f83933ae4886e61af945483df9cecc7",
+      "size": 3322.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/audio/drop_pop_v001.wav.import",
+      "sha256": "57693412a70507c89eaf70f1c4b461ef249bb0380616d59da493572456c78b32",
+      "size": 160.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/audio/feast_pop_v001.wav.import",
+      "sha256": "eca50100dea0eee9cd0e162597598ad77c391b09db991722b9ee1e62fa952c9f",
+      "size": 161.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/audio/game_bubble_pop.ogg.import",
+      "sha256": "a9dbb1605ab93f4e2e4bb92d9bfacff7484b77ba87c0d40cb8c9083acb4c114b",
+      "size": 183.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/audio/impact_pop_v001.wav.import",
+      "sha256": "41923a68e6e20ce842ca5157da6ab7e8a8ac080c33cb7ffa724f1d4816451bde",
+      "size": 162.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/audio/jollof_bounce.ogg.import",
+      "sha256": "bfa32e486aa41b426f748ab17046208695583fefb82f9c61f991390a001a4d44",
+      "size": 180.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/audio/merge_b_pop_v001.wav.import",
+      "sha256": "17d4907ee9689333740a26696595219e93f5de3022dec130103fc5b97e093d78",
+      "size": 163.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/audio/merge_c_pop_v001.wav.import",
+      "sha256": "c945293947686b9a2c930bc74d67afe4d40390d5c57584bea794209f75eb67cc",
+      "size": 162.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/audio/merge_pop_v001.wav.import",
+      "sha256": "e1c6290365255b882d6f8bf6730e61e8fcf685de652decb87bd56af01fd1fa0d",
+      "size": 161.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/audio/power_pop_v001.wav.import",
+      "sha256": "6edeb06fd9aa96521ccfd693dd7035f0b1e6805c512e3d1e9c42cc6fabbb95a1",
+      "size": 161.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/audio/ui_pop_v001.wav.import",
+      "sha256": "6976da1b13577b097e777ea1510cb37273fe10c37169623f52f192c97bed5b43",
+      "size": 158.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/audio/warning_pop_v001.wav.import",
+      "sha256": "2f314c4ca4bd126b4db1262d6a7143afb0b1c4d850f1b369288edde2c2d674fa",
+      "size": 163.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/fonts/Nunito.ttf.import",
+      "sha256": "76597eb133c092183e97a243f1bbaf6d6879c67be1ed5ec6af0e965f5fc30ad1",
+      "size": 162.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/fonts/OFL.txt",
+      "sha256": "580df76c95a1ec5ab878ceb25bb3d85c6a076804e9c970c8c6972aea775fdf65",
+      "size": 4385.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/food/food_akara_auth_v002.asset.json",
+      "sha256": "a6743a9c29f9bf911244d9e47383f8cae46db510874480f459bfff6f35291727",
+      "size": 756.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/food/food_akara_auth_v002.png.import",
+      "sha256": "dbd062afc9d60094f9e60a30ff2d5641b74f300e70a499f3d19d4f743ae73a5a",
+      "size": 209.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/food/food_akara_auth_v003.asset.json",
+      "sha256": "3d5c96ab6738fc90bde45282912b88fa58538054375f70aef424ba436947119c",
+      "size": 755.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/food/food_akara_auth_v003.png.import",
+      "sha256": "6d5148d7260c8e6c879e9e3208422677c0be8266ad8535d1a237b8b82267818d",
+      "size": 209.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/food/food_akara_body.asset.json",
+      "sha256": "0485cf0e10209327c6228e71b2fcadb266e5476813c8825e8d3c91365d95264c",
+      "size": 804.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/food/food_akara_body.png.import",
+      "sha256": "878ba1bfda163b5fb5d7e0d7fe8df336047f43dacebdcdd187541253c7773367",
+      "size": 204.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/food/food_dodo_auth_v001.asset.json",
+      "sha256": "f9aca3322542000f795d2ca059375bb058856aad4baf6d84e545ed4e7345ca52",
+      "size": 755.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/food/food_dodo_auth_v001.png.import",
+      "sha256": "d5ac8a7de200d84b81f12b6fc2e1c365d8705b317c2f2ef8f74122da13289fba",
+      "size": 208.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/food/food_dodo_body.asset.json",
+      "sha256": "d12754e804dd51c9e3cef6feb445fdf4f169abe170fbc06ff4ae33e8c4495aa3",
+      "size": 754.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/food/food_dodo_body.png.import",
+      "sha256": "4e7533f661c9be982d60e59622e99e2911258b9c5753161ca606bf7d48c9f147",
+      "size": 202.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/food/food_eba_auth_v002.asset.json",
+      "sha256": "f57b930a4fe5b3d368652de6c748517997c957cff11e6c137495299626e98f4e",
+      "size": 754.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/food/food_eba_auth_v002.png.import",
+      "sha256": "9bb50c474811f46c17e27c6a45843dff34f860b6d135e1673db890b073058b38",
+      "size": 207.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/food/food_eba_auth_v003.asset.json",
+      "sha256": "121dde3b4e59ec32ff312aa9c4e54de611fe4e6b5f8e61134f3b7e7aa48608eb",
+      "size": 753.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/food/food_eba_auth_v003.png.import",
+      "sha256": "0f4494708532b68fd592b4dcfdc7c2012f2ccc4106657a2be740ec3ad998f58f",
+      "size": 207.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/food/food_egg_roll_auth_v002.asset.json",
+      "sha256": "9b71d2ac582f6a8e84d9bb32a70eeb96c8f2c946637e2e8f59b81d53cf356f87",
+      "size": 758.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/food/food_egg_roll_auth_v002.png.import",
+      "sha256": "1d958a60f4ccdd672b5847d32b2509dc84302400cdb5eccdda401c750671ec28",
+      "size": 212.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/food/food_garri_auth_v002.asset.json",
+      "sha256": "0ac78a5fd85b06b0c2a7fdfa3b210d99b1650ca25ab1e93804dfb5647d5cc94d",
+      "size": 756.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/food/food_garri_auth_v002.png.import",
+      "sha256": "fe36389a8908286892b3ff1e943cc79614ac76f408dc239b2c02d6345d3c06d1",
+      "size": 209.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/food/food_garri_auth_v003.asset.json",
+      "sha256": "70ca0e33c518a58485919a57db0b23bf82bd8d4666dde2cd4f600919f289d937",
+      "size": 755.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/food/food_garri_auth_v003.png.import",
+      "sha256": "dcef937a8eb13d6551fee89e21999dcf27fde5f841f7d3bff2a1f2454f654536",
+      "size": 209.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/food/food_garri_body.asset.json",
+      "sha256": "4b59925a544258eecd3c495375ee45d685ca27137249eba75be9e8be8093611f",
+      "size": 804.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/food/food_garri_body.png.import",
+      "sha256": "bccd9061f833cc60c44610d4c260ca4165ef40150ce4deed14ad0406d802ac34",
+      "size": 204.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/food/food_groundnut_auth_v003.asset.json",
+      "sha256": "d6ee0cf597006574aaa03a6c6662077cb6cc9abdc3ffc351fd574512a545883b",
+      "size": 761.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/food/food_groundnut_auth_v003.png.import",
+      "sha256": "e58c0a709ea32c795daf5314f42248fcb5ebd86f92b7e2be05f144edc5c11405",
+      "size": 213.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/food/food_groundnut_auth_v004.asset.json",
+      "sha256": "ecdaabbbc98cc262706a6474174c17fed5aa92d29aebf69d19e88e53dfe0efe2",
+      "size": 761.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/food/food_groundnut_auth_v004.png.import",
+      "sha256": "b248fda06f18c350c48a9837f22a074d6dfd1e191dc28cffb457e8caab8d1222",
+      "size": 213.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/food/food_groundnut_auth_v005.asset.json",
+      "sha256": "c448804df522d9b772974c85337451391e0739760595f1c9c8fd40c0fa0a76ab",
+      "size": 760.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/food/food_groundnut_auth_v005.png.import",
+      "sha256": "3e49c757bcb3cdc45926e2fefe8191ef34b4ffbb8a86875ce77e3e054f219864",
+      "size": 212.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/food/food_groundnut_body.asset.json",
+      "sha256": "60865c24f172e373a61738c9ace7e60d603b4ff189b4ff88498346333b138533",
+      "size": 804.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/food/food_groundnut_body.png.import",
+      "sha256": "6b5963dc954c9b4bab59d57c6698247367202d764203938269491cb9dd5ac7c2",
+      "size": 208.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/food/food_groundnut_body_v002.asset.json",
+      "sha256": "73eba84ec395a54d0b6fa2c5188de5da46a50d410f85762fb6070fabdeb6f76e",
+      "size": 814.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/food/food_groundnut_body_v002.png.import",
+      "sha256": "f6ba28b3766c5a906ce0e15cd67f025852f49c407ea8b1d0d6ac336352d91875",
+      "size": 213.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/food/food_jollof_rice_ball_auth_v001.asset.json",
+      "sha256": "8f27b7951282e664f597def87229efc3490568ec7a651449a91148928e570106",
+      "size": 766.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/food/food_jollof_rice_ball_auth_v001.png.import",
+      "sha256": "6aec70b4087ca71dfbbfc771dfb025cb246fd1547949e786514b23c1de45b4ab",
+      "size": 220.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/food/food_jollof_rice_ball_auth_v002.asset.json",
+      "sha256": "fe712e7f151385d510f1e02f2892f63cfd1c2b31b0c045b9b196ef30d695edb6",
+      "size": 767.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/food/food_jollof_rice_ball_auth_v002.png.import",
+      "sha256": "38308a49c0304a7b41afb70ced67b8884fbe218f338bc5285d373be224e80277",
+      "size": 219.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/food/food_jollof_rice_ball_body.asset.json",
+      "sha256": "28c62c59ef5017d96b509bde345a9528800f46df2065c896d71ce01c48b37362",
+      "size": 754.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/food/food_jollof_rice_ball_body.png.import",
+      "sha256": "f59f4aeb018bafd488403a904c8dd5c7480386f885f888f982e50a46120f91f9",
+      "size": 215.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/food/food_masa_auth_v001.asset.json",
+      "sha256": "a4ac318b38792ca1beead2a0c33d7c32373d48558911b0b326ab1317039f1649",
+      "size": 754.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/food/food_masa_auth_v001.png.import",
+      "sha256": "6d298d301753f255b646dec31a3878f81d6a7de53a28e4d48efbcd7a2b272d2a",
+      "size": 207.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/food/food_moi_moi_auth_v001.asset.json",
+      "sha256": "86f5df95392551897d1d92b93a90eeb4cab8fa45066fd41bccb59946685bdf0f",
+      "size": 759.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/food/food_moi_moi_auth_v001.png.import",
+      "sha256": "614d9f6641061d86989a0cac5882655dd9ee3bc913cfb20a34acd183d6c9a47b",
+      "size": 211.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/food/food_moi_moi_body.asset.json",
+      "sha256": "cf5cf5564df7a68f19040ac32a47cb18affefa678cf1b526808754559e8a2c11",
+      "size": 756.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/food/food_moi_moi_body.png.import",
+      "sha256": "c43d28dd7e165e9c982fa7681b16ce1f80b1fb4065d4264bb4261ac3a6b0dd8a",
+      "size": 206.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/food/food_nigerian_feast_ball_auth_v001.asset.json",
+      "sha256": "3aeac30734939cb432418a7a39113310e59da0fdc51b6d7681f03306d739cbc3",
+      "size": 770.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/food/food_nigerian_feast_ball_auth_v001.png.import",
+      "sha256": "cf27ad2d41ddd2cdea619a90148ec569f337303f747001879eb7d8bb29405dd1",
+      "size": 223.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/food/food_pounded_yam_auth_v002.asset.json",
+      "sha256": "fab9244599cd0d9c98be7b3546f16d6bf6cb83d18b4409c1b908ca3a7e0626b2",
+      "size": 762.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/food/food_pounded_yam_auth_v002.png.import",
+      "sha256": "30639140c4d342b8fc00b95f9d53f8a0c7ace4abd9dc3a7e828503855400132a",
+      "size": 215.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/food/food_pounded_yam_auth_v003.asset.json",
+      "sha256": "cd74ec1831a97dee024f4e7b1a34e556f6434baf55370dc4b4945d181f28b056",
+      "size": 763.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/food/food_pounded_yam_auth_v003.png.import",
+      "sha256": "3d7b446278487cd429a2bc95445dcc787ad39c0959c89386fbb60c1908faed39",
+      "size": 215.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/food/food_puff_puff_blink_v001.asset.json",
+      "sha256": "2038e23861ba669cbf8b21a410847e7671da9cec078652019639d1bb307c8530",
+      "size": 770.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/food/food_puff_puff_blink_v001.png.import",
+      "sha256": "b141ad23bcc9eb649c0b440d9c7d3f09a3e16b2234bd8028f2298a880957f241",
+      "size": 213.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/food/food_puff_puff_body.asset.json",
+      "sha256": "25b513b7680c5f9f37d6b214315a11c1baed6c0e9705543d3614811ac684fd8b",
+      "size": 755.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/food/food_puff_puff_body.png",
+      "sha256": "cb43c6f7196b647ac206237a35c059da4856d30d6e4dd6de49799e5ba38ecc29",
+      "size": 91071.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/food/food_puff_puff_body.png.import",
+      "sha256": "409a9b41f80b45eb0354cfcdd671212f233df9d9b263dde87338c20e33537709",
+      "size": 208.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/food/food_suya_ball_auth_v001.asset.json",
+      "sha256": "2b424f22bbf3ff45c9d7496f3948a91a92e0f566e1a5513f2c31c4a241d0a60a",
+      "size": 759.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/food/food_suya_ball_auth_v001.png.import",
+      "sha256": "5c8594631bc7a81a3c9902f49e30cd72adc38def0be8f5c41004120aa73a76e2",
+      "size": 213.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/food/food_suya_ball_auth_v002.asset.json",
+      "sha256": "d9ea642cb013cde4a1130e96b88cfa1267f9f59eff1f25886c58174511aef380",
+      "size": 758.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/food/food_suya_ball_auth_v002.png.import",
+      "sha256": "ae5c29793ade835218c8510a8095cd74967c8e692069fa2eebdb5fc302b64e5e",
+      "size": 213.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/food/food_suya_ball_auth_v003.asset.json",
+      "sha256": "32cfd1e5ddbf735697568d8572fd3f3ad505bf9add98593577f782d38caf255a",
+      "size": 758.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/food/food_suya_ball_auth_v003.png.import",
+      "sha256": "3029eda899a77cf84993d06d77593630f5edffa797170180af2ee84bb7681b8f",
+      "size": 213.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/mortar/mortar_interior.png.import",
+      "sha256": "89dd0b4c850d69307bc980e27ad87db33eba3855eab0b304cf474cac51a7bd2a",
+      "size": 204.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/mortar/mortar_skirt.png.import",
+      "sha256": "bd71f6024707a34a61ce673997ac4c6a37fa47f5b297a88c6299b234e4fbaa60",
+      "size": 200.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/mortar/mortar_wall.png.import",
+      "sha256": "446c1f33b599842bd857e3424f5964fb1adbcb30b6a9369da166353b7dcda008",
+      "size": 200.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/mortar/vessel_front_v002.png.import",
+      "sha256": "e9155faa37543c76a1361cd9c896bf8a5bac6361eda1f6c53331dbf35d6bade6",
+      "size": 206.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/mortar/vessel_front_v003.png.import",
+      "sha256": "fa6a8b7532f2fb10db7ac68e30809f33502f3adcd9501c4098395fbfdaf0919d",
+      "size": 206.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/mortar/vessel_left_v002.png.import",
+      "sha256": "bc4af1b30864e1d8b1af70acd683dfb40ca4e6b38fcdc4e29847c03d56814906",
+      "size": 205.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/mortar/vessel_rear_v002.png.import",
+      "sha256": "62d2ba9d53b85d6bd6be5b2b1b12f1ba93ace282cc74b379f2b9a3d622764731",
+      "size": 205.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/mortar/vessel_right_v002.png.import",
+      "sha256": "d38359a4c675ddb9653314295afdc9fed7b7dfe3ef6639e1ea95e5986d089608",
+      "size": 206.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/ui/batch.svg.import",
+      "sha256": "984c0731f1d5689902aa438ced51f41824c94389490f8261af506adb23f6fdef",
+      "size": 194.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/ui/clear_small.svg.import",
+      "sha256": "ef17ee9819239011dc8290c5b5994c1244b7cb16911bd2c1901d52501bc1b32d",
+      "size": 199.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/ui/cowrie.svg.import",
+      "sha256": "d8dbf03b03383c902e2c45123ac94fac71eaa49fb3c7b35c0dc972a60e81f9f5",
+      "size": 194.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/ui/cowrie_ui.png.import",
+      "sha256": "9873c4db36bdea93f574edfbf83f26eca708e76a3ec33462619945a78eb4b6fc",
+      "size": 197.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/ui/flick.svg.import",
+      "sha256": "5427f32624621e69f6f247e0bd3fe76cbfc7cd17bbb67acf431e689a75ded0e3",
+      "size": 193.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/ui/flick_badge.png.import",
+      "sha256": "0184129b57c9beba2f88a38a08bd97439da1a02daceb447bc27a50f17cd71317",
+      "size": 200.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/ui/flick_hero.png.import",
+      "sha256": "fcbd79e980c157d807d294ba88216ccb9034027ddd34328926fd9b38237c4c23",
+      "size": 199.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/ui/gold_button.svg.import",
+      "sha256": "90fe0f856f7f1ac5028153f08ba83132dfa77e6b08773ca88993effd6dbf8c85",
+      "size": 200.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/ui/guide_hand.svg.import",
+      "sha256": "a38ce3f2132891434cbf27601f8c48754dab229d5d31e24066bf7ffb44d2c9e0",
+      "size": 199.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/ui/ingame_wordmark.png.import",
+      "sha256": "c85f88ace9277831cc6d7318b081652bbf9765c4367958c28d9964b3a37a78ad",
+      "size": 204.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/ui/options.svg.import",
+      "sha256": "80aeff051475775139cf673f907b500f3b64dffa0dee0fa03e17af99a650cbfd",
+      "size": 196.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/ui/pair_up.svg.import",
+      "sha256": "a070882f3a9dcf3dc94c13f5e112554873a1bd14e427de875ee290c6deb637f6",
+      "size": 196.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/ui/power_shell.svg.import",
+      "sha256": "704c6f12a4a2c6b45fdd5ca67c8b02bed449bf07fcfd5fab1e97c6496caa1067",
+      "size": 200.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/ui/power_shell_empty.svg.import",
+      "sha256": "2f8fdf496ed7a46e88b8d6cdf1cc91a896bc7c9f16f1d435cbd98b693c3e5aa0",
+      "size": 206.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/ui/remove_one.svg.import",
+      "sha256": "f2e2df501877f93347e347b13bbb0db66ce8968ee6cf68e3e9bdf10a25abe98e",
+      "size": 199.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/ui/restart.svg.import",
+      "sha256": "438ca0f85cc3ee0f3f26071e2861c0529a337c050f4ffb17e967646dbe729da5",
+      "size": 196.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/ui/run_trophy.svg.import",
+      "sha256": "6451c89f693e14e4c4f8da2ad3166d0d2bede02ab1b6af657936c32a26639eaf",
+      "size": 199.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/ui/scoop_pour.svg.import",
+      "sha256": "50746a635812575b9abb5ee7bbe79a929bbfa9f3bb34e8af9658433c48a4ac54",
+      "size": 199.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/ui/shake.svg.import",
+      "sha256": "86d44bd55eb0fd66b8133280cf3fc90344ffaf953125a43bbb44ff8975081396",
+      "size": 194.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/ui/shake_hand_phone.png.import",
+      "sha256": "98382af94fb6f6e7c6219676e8aa386caf14adf7ef3b0b15650f0fd3da431f38",
+      "size": 205.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/ui/shake_new.svg.import",
+      "sha256": "f57771803e15cc72d8f878f17f527c8523e29a7520b62fd13ec38ba501c9d553",
+      "size": 198.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/ui/sound.svg.import",
+      "sha256": "6d44112c33dd959040e188a2bd15c79bede26939c17c361233ea0961dd815efa",
+      "size": 194.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/ui/sound_off.svg.import",
+      "sha256": "80306fa0d1f799192329f0dc56f75d5386e7f114be0cb4d0c3d6be09e9259ad2",
+      "size": 198.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/ui/spoon_transfer.svg.import",
+      "sha256": "0ff11120b0d9df995544cfde903af4d613c5f5c8bef9667f29217979cb3c0fce",
+      "size": 203.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/ui/swipe_hint.svg.import",
+      "sha256": "0f6c6600187224dd300fa6d9b2b8146cd4f979643362c3a84f8171841fbeb6bf",
+      "size": 199.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/ui/two_course.svg.import",
+      "sha256": "eca8b1cf14c8494f7099ed23f9edcb162803b9d6596e3a3d651c3e87343cc45c",
+      "size": 199.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/ui/upgrade.svg.import",
+      "sha256": "d09cd84d771a01af4dfb84dbce1f58a4cae30b9263b13dd3fcc7162a15b72ea6",
+      "size": 196.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets/ui/utility_shell.svg.import",
+      "sha256": "b4ef812909e20f9ab2734fc5582156ca88f53203ab473cb829741b6618e4dc09",
+      "size": 202.0
+    },
+    {
+      "original_identical": true,
+      "path": "assets.sparsepck",
+      "sha256": "2225f57b7b936afc5d887964b90d9b27a4e3e73b42cfb98714d2d6c85475ea76",
+      "size": 24120.0
+    },
+    {
+      "original_identical": true,
+      "path": "data/asset_manifest.json",
+      "sha256": "ca28417b82c3b5bf2b124e6af86f80bf03874800d8bdf9e763e7a42278e78cbd",
+      "size": 8421.0
+    },
+    {
+      "original_identical": true,
+      "path": "data/balance.json",
+      "sha256": "751af19126e9bda22dfbda2f164d9dcefafb4276321a8e3f8ddb8ddf66cafc19",
+      "size": 3842.0
+    },
+    {
+      "original_identical": true,
+      "path": "data/collection_ui.json",
+      "sha256": "1f6222af8fbcb1acc71790f4f961644e2c897d59a22536020de72f509fff930a",
+      "size": 558.0
+    },
+    {
+      "original_identical": true,
+      "path": "data/economy.json",
+      "sha256": "d61499a1ce459b83ee6df3fd11246298b4b53d783cdb3e481b151c5bb9eeca80",
+      "size": 747.0
+    },
+    {
+      "original_identical": true,
+      "path": "data/food_animation.json",
+      "sha256": "63ee7431a9a1f86266bd1fae552fbfb53b15f9f12ab0c145f300158fb76b1025",
+      "size": 2325.0
+    },
+    {
+      "original_identical": true,
+      "path": "data/food_catalog.json",
+      "sha256": "d481861e69b93ad352189499b345bc142e98ba2128ac17712cf562340d3c6399",
+      "size": 16470.0
+    },
+    {
+      "original_identical": true,
+      "path": "data/food_shapes.json",
+      "sha256": "62c6db538bbea3c211429c69227a8b0927db76e19c5fc6bcedbe3b092e01efae",
+      "size": 9282.0
+    },
+    {
+      "original_identical": true,
+      "path": "data/food_size_review.json",
+      "sha256": "46069b56b1c02aa0028c68661b90c7e1cda61a785c1ae8ccd3905f8102b58899",
+      "size": 689.0
+    },
+    {
+      "original_identical": true,
+      "path": "data/handoff_staging_manifest.json",
+      "sha256": "55e77bb748e823eb5a8f688598e0f2719b2efb00ad52786a423fb474a7e18287",
+      "size": 353.0
+    },
+    {
+      "original_identical": true,
+      "path": "data/motion_input.json",
+      "sha256": "8fa5d324843344559cdae6eaae38f97f5c8f2279e7b8b77f240028cdf1b257c0",
+      "size": 268.0
+    },
+    {
+      "original_identical": true,
+      "path": "data/pile_powers.json",
+      "sha256": "a607f531007b7ca71c47a70bbf0af0d41bf1ab43c6cc394c2bfc9562ebe2f3e3",
+      "size": 496.0
+    },
+    {
+      "original_identical": true,
+      "path": "data/power_prototype.json",
+      "sha256": "77aa06487c57f710847d470e1c6ba9db1aceed43e7d85afbb98829782337f0a2",
+      "size": 463.0
+    },
+    {
+      "original_identical": true,
+      "path": "data/responsive_layout.json",
+      "sha256": "d233246dab505546a099a10957e193371ee09ecea5f7822abd17fca629908820",
+      "size": 604.0
+    },
+    {
+      "original_identical": true,
+      "path": "data/rewarded_ads.json",
+      "sha256": "7d4e5c33106171eb9dafb674a8c5193138fc2d0efe0a1af07e2700a95d48305f",
+      "size": 878.0
+    },
+    {
+      "original_identical": true,
+      "path": "data/visual_layout.json",
+      "sha256": "eea7ce83d990df10eeee76825ca84fae956f39e831de9d4d2945a408cbfafa05",
+      "size": 1100.0
+    },
+    {
+      "ios_settings": true,
+      "original_identical": false,
+      "path": "project.binary",
+      "sha256": "33def01f8b2cf9659e78c083b9f7af003bb65629538dda94aad475356f212a0b",
+      "size": 1325
+    },
+    {
+      "original_identical": true,
+      "path": "scenes/game.tscn.remap",
+      "sha256": "db9ff689602a154d71ff00abed8b000e554706c12abb074f5ce09ce38819da43",
+      "size": 97.0
+    },
+    {
+      "original_identical": true,
+      "path": "scripts/audio_director.gd.remap",
+      "sha256": "80fae8c5a12d4cc36cb2a970987135a1bca9b252494c2491e3b10d107ed4fd91",
+      "size": 49.0
+    },
+    {
+      "fork_script": true,
+      "original_identical": true,
+      "path": "scripts/audio_director.gdc",
+      "sha256": "a08c33dfb8e284d7dd88122f4121588d14f17d68dff57d1b97dc91274d753974",
+      "size": 2324
+    },
+    {
+      "original_identical": true,
+      "path": "scripts/backend_client.gd.remap",
+      "sha256": "85136e93238d2043a3cda9987dec197b04ae2ae8461612fb28c4180b6b9d96c8",
+      "size": 49.0
+    },
+    {
+      "fork_script": true,
+      "original_identical": true,
+      "path": "scripts/backend_client.gdc",
+      "sha256": "45c56b6ef729d96785e7e838db95d412edfdbf933799d45af1a3bf434b6a4934",
+      "size": 8100
+    },
+    {
+      "original_identical": true,
+      "path": "scripts/catalog.gd.remap",
+      "sha256": "efa94580c3b790aaed94122e0396fce559166762ae7faec8db8cb0a42846861a",
+      "size": 42.0
+    },
+    {
+      "fork_script": true,
+      "original_identical": true,
+      "path": "scripts/catalog.gdc",
+      "sha256": "a4895bd1f8010761ec10ee8baafc83f874d684e6f35e62dc40d19b5d9af4fcbe",
+      "size": 2798
+    },
+    {
+      "original_identical": true,
+      "path": "scripts/commercial_provider.gd.remap",
+      "sha256": "f785e911a4e4305f79e8f1c33ca333d55836e0655de12aa9ba15d7fcca9ea93c",
+      "size": 54.0
+    },
+    {
+      "fork_script": true,
+      "original_identical": true,
+      "path": "scripts/commercial_provider.gdc",
+      "sha256": "e1b9dc3cad6349fc811ae68517a1ef6b2a96b00ec416e2486efd78fa796d37c9",
+      "size": 3273
+    },
+    {
+      "original_identical": true,
+      "path": "scripts/discovery_ribbon.gd.remap",
+      "sha256": "b36752c7954e03c0381aca33d39c5073dad6f41c96b18829e61ca0f29cc5ebff",
+      "size": 51.0
+    },
+    {
+      "fork_script": true,
+      "original_identical": false,
+      "path": "scripts/discovery_ribbon.gdc",
+      "sha256": "95e7f6b72503efa4ef35ea94e61d4dd461dd5604483a8da35fb1b2be7b68fd27",
+      "size": 8395
+    },
+    {
+      "original_identical": true,
+      "path": "scripts/drop_guide.gd.remap",
+      "sha256": "761e3cc66dea08868338d035c7d6563c4ff78d42fa587d0fcbc6236ddf013cf0",
+      "size": 45.0
+    },
+    {
+      "fork_script": true,
+      "original_identical": false,
+      "path": "scripts/drop_guide.gdc",
+      "sha256": "742cca32352c6c2ce53e7dfa3bdb5edc6838498187055e71c3803f77d74991b9",
+      "size": 9141
+    },
+    {
+      "original_identical": true,
+      "path": "scripts/economy.gd.remap",
+      "sha256": "8a2d10ff37afbc5bc8a9459610540343ec75f1782c3ab8e238bed0e853409c1e",
+      "size": 42.0
+    },
+    {
+      "fork_script": true,
+      "original_identical": true,
+      "path": "scripts/economy.gdc",
+      "sha256": "7818e2b450c69e956c56024bc22756ccfa9b07afe23c89bfbc526f878b952215",
+      "size": 7525
+    },
+    {
+      "original_identical": true,
+      "path": "scripts/economy_flow.gd.remap",
+      "sha256": "8f696dcb5756ce21bd6aa9a2db207a397237b0fb4705b851cf79bd87f2b1fae7",
+      "size": 47.0
+    },
+    {
+      "fork_script": true,
+      "original_identical": false,
+      "path": "scripts/economy_flow.gdc",
+      "sha256": "610f6a46755297d8eab0bd577e210f6a80f837a2a72aebf3021b855a6e52bc45",
+      "size": 34842
+    },
+    {
+      "original_identical": true,
+      "path": "scripts/flick_pad.gd.remap",
+      "sha256": "2c6113aaf920b2eca36c379a31307369d7ac75a64885927316303807bf46b5f5",
+      "size": 44.0
+    },
+    {
+      "fork_script": true,
+      "original_identical": true,
+      "path": "scripts/flick_pad.gdc",
+      "sha256": "8340655084221c8235e2fd719fe7ca7f49718434a2dc06eb2a0c9ed1abfa9028",
+      "size": 1692
+    },
+    {
+      "original_identical": true,
+      "path": "scripts/food.gd.remap",
+      "sha256": "edbe1692f8b22f9391e1f7dc563c1cdb5ea38665b52452fdce3bb0a9b23ca8a5",
+      "size": 39.0
+    },
+    {
+      "fork_script": true,
+      "original_identical": true,
+      "path": "scripts/food.gdc",
+      "sha256": "1bd6279544fa1700f3f14a5dab47d2d62bb2c6f465cf5a1a19d5f61d85e72bb3",
+      "size": 3831
+    },
+    {
+      "original_identical": true,
+      "path": "scripts/food_visual.gd.remap",
+      "sha256": "ccaaea172c97853e387cf32d5d95a08e2f8ffecbb23dbc7426295da1ceb4bcb9",
+      "size": 46.0
+    },
+    {
+      "fork_script": true,
+      "original_identical": true,
+      "path": "scripts/food_visual.gdc",
+      "sha256": "d127fc550ea9bfe748cb6974b196beefb2149d2f33906cb9f31600d3aec829f4",
+      "size": 6497
+    },
+    {
+      "original_identical": true,
+      "path": "scripts/game_controller.gd.remap",
+      "sha256": "72f6ae28a184916557d60be260ab95defc7753fe8df0661644fa895e86c652b0",
+      "size": 50.0
+    },
+    {
+      "fork_script": true,
+      "original_identical": false,
+      "path": "scripts/game_controller.gdc",
+      "sha256": "42e95714bfc839558913625722a7e5511e26ce18ac3d45b0a72d8815c5e02cd5",
+      "size": 47152
+    },
+    {
+      "original_identical": true,
+      "path": "scripts/icon_button.gd.remap",
+      "sha256": "057d5e2fdbf8c9755c933af5600ea54a350b6dcfc29f5b8730ce1bc09f6a1d64",
+      "size": 46.0
+    },
+    {
+      "fork_script": true,
+      "original_identical": false,
+      "path": "scripts/icon_button.gdc",
+      "sha256": "3415fa7af1d24f29a97609a5222a1e77684ebe6c2616638f5c5f27a093f9dbd4",
+      "size": 10427
+    },
+    {
+      "original_identical": true,
+      "path": "scripts/input_coordinator.gd.remap",
+      "sha256": "185919e1a06dcdc657213676e0f830973fb3f5d8878544ed296bec154ab30e64",
+      "size": 52.0
+    },
+    {
+      "fork_script": true,
+      "original_identical": true,
+      "path": "scripts/input_coordinator.gdc",
+      "sha256": "318ae0af5bbb5a2a84a423c3bf418fb9519d5774df2601ca674756fb2c52e1af",
+      "size": 1481
+    },
+    {
+      "original_identical": true,
+      "path": "scripts/merge_resolver.gd.remap",
+      "sha256": "bcc696954f64ae788c2e30834a6a460da2948f516f9ef7c788b0e86dfd709343",
+      "size": 49.0
+    },
+    {
+      "fork_script": true,
+      "original_identical": true,
+      "path": "scripts/merge_resolver.gdc",
+      "sha256": "be6e93bb649fcdc7cdc641188a1f5d423aad1fb2ee2f545f9de2670f294e5dee",
+      "size": 1313
+    },
+    {
+      "original_identical": true,
+      "path": "scripts/modal_layout.gd.remap",
+      "sha256": "2ded6f62ff3d71f2d1dbdb079eb642181f0b0635451f0f229f82ea058a478d25",
+      "size": 47.0
+    },
+    {
+      "fork_script": true,
+      "original_identical": true,
+      "path": "scripts/modal_layout.gdc",
+      "sha256": "33a9e5203632da800c67870803401b3fff3286b6c0514575f36f2bb9f705e17d",
+      "size": 4907
+    },
+    {
+      "original_identical": true,
+      "path": "scripts/motion_inertia.gd.remap",
+      "sha256": "3ee4b3a1a665556ecaae5b580397070f057c2e49930672c62723d4d5c4e6aa31",
+      "size": 49.0
+    },
+    {
+      "fork_script": true,
+      "original_identical": true,
+      "path": "scripts/motion_inertia.gdc",
+      "sha256": "f99c6b6c71d5d41a58b91779452ca7039ce3a93d6901e84040fa189e01297b0e",
+      "size": 1272
+    },
+    {
+      "original_identical": true,
+      "path": "scripts/motion_shake.gd.remap",
+      "sha256": "28f725a7b75c83f37b23c1320f1b32db3be35ca676e737951ddca2fb0471691a",
+      "size": 47.0
+    },
+    {
+      "fork_script": true,
+      "original_identical": false,
+      "path": "scripts/motion_shake.gdc",
+      "sha256": "f93ba2fbe6f0938f463ff24704bf93fc7ee75a84e81b165d5eff2dc191584d87",
+      "size": 9540
+    },
+    {
+      "original_identical": true,
+      "path": "scripts/pile_power_state.gd.remap",
+      "sha256": "a6e7ff3a19487b36969717a5224bb38730f52f29224fc8870b63176c88976627",
+      "size": 51.0
+    },
+    {
+      "fork_script": true,
+      "original_identical": true,
+      "path": "scripts/pile_power_state.gdc",
+      "sha256": "85df89720b8780a206061c87fee3fd749910e2dea0886c9be757419990169d75",
+      "size": 3491
+    },
+    {
+      "original_identical": true,
+      "path": "scripts/pile_powers.gd.remap",
+      "sha256": "f5a00ffa68969a064346dbf7d50196520d265377e4ef6b199ce899965508610b",
+      "size": 46.0
+    },
+    {
+      "fork_script": true,
+      "original_identical": true,
+      "path": "scripts/pile_powers.gdc",
+      "sha256": "1a126b566fe2dbd63b2d2b1d1d411439529bec3478b9390c641059d52f916fe5",
+      "size": 29381
+    },
+    {
+      "original_identical": true,
+      "path": "scripts/popup_card.gd.remap",
+      "sha256": "95bfa3485d6d71bbac9c1a0dfed7a6527009544da1bcb8438c8a38a5fa15a9cb",
+      "size": 45.0
+    },
+    {
+      "fork_script": true,
+      "original_identical": true,
+      "path": "scripts/popup_card.gdc",
+      "sha256": "7a0dceba520ae275c2c526784145928c57cb8af54a92a1f531e50d0428e17465",
+      "size": 1277
+    },
+    {
+      "original_identical": true,
+      "path": "scripts/power_set.gd.remap",
+      "sha256": "1b7e88a374545e3b5acc5e4f54bea5c1bbb9ac340bbc538c7ccfdbaebef633df",
+      "size": 44.0
+    },
+    {
+      "fork_script": true,
+      "original_identical": true,
+      "path": "scripts/power_set.gdc",
+      "sha256": "b4009bdd9f15bf1baf57ba8c0fc3e72495c238faea27c0fa8886fba9b5f7ec1b",
+      "size": 19450
+    },
+    {
+      "original_identical": true,
+      "path": "scripts/receipt_delivery.gd.remap",
+      "sha256": "c531b661187260cdc788a9093516fde1b11b4f0cce529312aa7eea7e296016c3",
+      "size": 51.0
+    },
+    {
+      "fork_script": true,
+      "original_identical": true,
+      "path": "scripts/receipt_delivery.gdc",
+      "sha256": "ffd4269323cee77e0f678383f0edb22dc637da0eb4118da0d646aacb7514c92a",
+      "size": 4721
+    },
+    {
+      "original_identical": true,
+      "path": "scripts/rewarded_ads.gd.remap",
+      "sha256": "f40f306fa1b3c3d9577bd5edbac85232b9c191fbf803cbc131f1821498e5afc4",
+      "size": 47.0
+    },
+    {
+      "fork_script": true,
+      "original_identical": true,
+      "path": "scripts/rewarded_ads.gdc",
+      "sha256": "fd62f5741ef4754fb0626d09e1e114a5e19c96955afd0fe0f23877571208257f",
+      "size": 5671
+    },
+    {
+      "original_identical": true,
+      "path": "scripts/save_store.gd.remap",
+      "sha256": "206d18e92765973b0cd3b7631ed17b500152250d245b6c4e20a4643d083ab69b",
+      "size": 45.0
+    },
+    {
+      "fork_script": true,
+      "original_identical": true,
+      "path": "scripts/save_store.gdc",
+      "sha256": "c7e0664dd3255a1faff8a69696eef6fcf99e4f816bf77a84e3fed1f387d8b800",
+      "size": 14375
+    },
+    {
+      "original_identical": true,
+      "path": "scripts/settings_toggle.gd.remap",
+      "sha256": "db01bff642c5f681e2ec8f3b4b2d07d32852e2302a8ade157cf8a8b74ea9714a",
+      "size": 50.0
+    },
+    {
+      "fork_script": true,
+      "original_identical": true,
+      "path": "scripts/settings_toggle.gdc",
+      "sha256": "12926d07c1780b507cf26a5f70ec29ba5408b41276ac56be5933fe33046dabc5",
+      "size": 2338
+    },
+    {
+      "original_identical": true,
+      "path": "scripts/spoon_pad.gd.remap",
+      "sha256": "15ee88fc126fcb7d2fd763b8cae5b8e9d93b8fc03c0db85429d4405f2de5c14c",
+      "size": 44.0
+    },
+    {
+      "fork_script": true,
+      "original_identical": true,
+      "path": "scripts/spoon_pad.gdc",
+      "sha256": "6cff12118750d414d331199af1ba3a2f2a6575531f0163cabccf690848e59127",
+      "size": 1229
+    },
+    {
+      "original_identical": true,
+      "path": "scripts/test_ads.gd.remap",
+      "sha256": "365c1e00fc0a01cb08b0bcb078adffadf7c2bc1952fcdd0dbf595870ee53b1d6",
+      "size": 43.0
+    },
+    {
+      "fork_script": true,
+      "original_identical": true,
+      "path": "scripts/test_ads.gdc",
+      "sha256": "0518845b392ff891adef8aff7511032a6a13c0c7ccc183f210ff80acbf453cdb",
+      "size": 2989
+    },
+    {
+      "original_identical": true,
+      "path": "scripts/touch_button.gd.remap",
+      "sha256": "a19426943e77e0ebd3dfd82fc5046391d53830f7fa36cb876531ac39fe28703b",
+      "size": 47.0
+    },
+    {
+      "fork_script": true,
+      "original_identical": true,
+      "path": "scripts/touch_button.gdc",
+      "sha256": "0fb1f2225dc35d91ec75a696b33aea7b43feb440d610e3968dfbca37c43aa811",
+      "size": 901
+    },
+    {
+      "original_identical": true,
+      "path": "scripts/visual_skin.gd.remap",
+      "sha256": "7c57e3c5e83a9c237f4909bd9772d4b0adb376aff4a46c05c3bdf18c03df965d",
+      "size": 46.0
+    },
+    {
+      "fork_script": true,
+      "original_identical": true,
+      "path": "scripts/visual_skin.gdc",
+      "sha256": "b0f39872e5614f5af38cb1f5aacbfde81094c8c3d62a9c960769d9c6f377e633",
+      "size": 4259
+    },
+    {
+      "original_identical": true,
+      "path": "shaders/food_eyes.gdshader",
+      "sha256": "8ad51c4218c6ee97e89e3687604c2e795861313d189b46563b74d6100d3391e4",
+      "size": 1470.0
+    },
+    {
+      "original_identical": true,
+      "path": "shaders/portrait_silhouette.gdshader",
+      "sha256": "53b1121969572377b3611d9af70e1654e5e6e13f13e357bbe35e2b2e9b6ca184",
+      "size": 209.0
+    },
+    {
+      "original_identical": true,
+      "path": "shaders/vessel_warmth.gdshader",
+      "sha256": "a50b7fcf2f256c0f612a713e64a78571d53b7a02fea47c52f6796c4a8a4523f3",
+      "size": 716.0
+    },
+    {
+      "fork_script": true,
+      "path": "scripts/ios_feedback.gdc",
+      "sha256": "a6ab1d7551f57fe9d48faf70555af790c582aae637a0a44c2ce161acc413151b",
+      "size": 1125
+    },
+    {
+      "new_remap": true,
+      "path": "scripts/ios_feedback.gd.remap",
+      "sha256": "745fbab633f09b35c5e331804c55029c61d00522bcb0db8e6ea64c4fdefab2b6",
+      "size": 47
+    },
+    {
+      "fork_script": true,
+      "path": "scripts/ios_motion.gdc",
+      "sha256": "059481792741c284d3d69fbde7dd6c28efb8533281645f23789c457839a4bc19",
+      "size": 3278
+    },
+    {
+      "new_remap": true,
+      "path": "scripts/ios_motion.gd.remap",
+      "sha256": "9408c25480d84716c4e116a44bf49101345759129863ee25340b431a8c152f49",
+      "size": 45
+    }
+  ],
+  "scope": "Explicit modified iOS fork; original AAB resources unchanged except listed fork scripts/settings; capture QA excluded from shipping pack"
+}

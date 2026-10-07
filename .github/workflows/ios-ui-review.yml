@@ -1,32 +1,66 @@
-name: iOS visual review
+name: Chop Drop TestFlight release
 on:
   workflow_dispatch:
 permissions:
   contents: read
 concurrency:
-  group: chop-drop-ios-ui-review
-  cancel-in-progress: true
+  group: chop-drop-ios-testflight
+  cancel-in-progress: false
 jobs:
-  simulator:
+  release:
     runs-on: macos-26-intel
     timeout-minutes: 20
-    strategy:
-      fail-fast: false
-      matrix:
-        device: [small, large]
     env:
-      IOS_CAPTURE_DEVICE: ${{ matrix.device }}
+      APPROVED_GAME_COMMIT: 6427f60a1e122805aa895f272d30258704d6cd17
     steps:
-      - uses: actions/checkout@v7
+      - name: Check out release tooling
+        uses: actions/checkout@v7
         with:
           persist-credentials: false
-      - name: Verify fork and render targeted iPhone screens
-        run: bash ios/ci/build-ios-ui-review.sh
-      - name: Save bounded visual review evidence
+      - name: Check out exact approved game
+        uses: actions/checkout@v7
+        with:
+          ref: 6427f60a1e122805aa895f272d30258704d6cd17
+          path: release-source
+          persist-credentials: false
+      - name: Confirm upload secret exists without exposing its value
+        env:
+          ASC_UPLOAD_PRIVATE_KEY: ${{ secrets.ASC_UPLOAD_PRIVATE_KEY }}
+        run: test -n "$ASC_UPLOAD_PRIVATE_KEY"
+      - name: Create approved one-build signing key and public CSR
+        working-directory: release-source
+        run: bash ../ios/release/prepare-ephemeral-signing.sh
+      - name: Save only public signing request
+        uses: actions/upload-artifact@v7
+        with:
+          name: chop-drop-public-csr-${{ github.run_id }}
+          path: release-source/out/public-signing-request/
+          retention-days: 1
+          if-no-files-found: error
+      - name: Build exact approved shipping device archive
+        working-directory: release-source
+        run: bash ../ios/release/prepare-testflight-build.sh
+      - name: Receive and verify public certificate and app profile
+        working-directory: release-source
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: bash ../ios/release/await-public-signing.sh
+      - name: Sign, validate and upload to App Store Connect for TestFlight
+        working-directory: release-source
+        env:
+          ASC_UPLOAD_PRIVATE_KEY: ${{ secrets.ASC_UPLOAD_PRIVATE_KEY }}
+        run: bash ../ios/release/sign-and-upload-testflight.sh
+      - name: Delete all temporary private signing material
+        if: always()
+        working-directory: release-source
+        run: bash ../ios/release/cleanup-ephemeral-signing.sh
+      - name: Save release receipts and signed IPA only
         if: always()
         uses: actions/upload-artifact@v7
         with:
-          name: chop-drop-ios-power-clearance-${{ matrix.device }}
-          path: out/evidence/
+          name: chop-drop-testflight-${{ github.run_id }}
+          path: |
+            release-source/out/evidence/
+            release-source/out/export/*.ipa
           retention-days: 1
           if-no-files-found: warn
