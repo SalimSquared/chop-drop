@@ -25,9 +25,17 @@ func run_tests() -> void:
    var hit := Rect2(game.hud.position + button.position, button.size)
    var gap := bowl_top - visible.end.y
    var tap_points: Vector2 = button.size * float(fixture.points_width) / 720.0
+   var arrow_badge_gap := 0.0
+   if kind == "pair_up":
+    # Compare the original alpha-painted arrow edge with the actual badge rect.
+    var tex: Texture2D = button.rail_glyph.texture
+    var paint := tex.get_image().get_used_rect()
+    var arrow_right: float = button.size.x*0.5 + (float(paint.end.x)/tex.get_width()-0.5)*button.power_diameter()
+    arrow_badge_gap = button.badge_layout().rect.position.x - arrow_right
    var good: bool = button.flat_power_rail and gap >= 16.0 - 0.01 and bowl_top - hit.end.y >= 16.0 - 0.01 and tap_points.x >= 44 and tap_points.y >= 44 and fixture.safe.encloses(visible)
+   if kind == "pair_up": good = good and arrow_badge_gap >= 6.0
    if not good: failures += 1
-   controls.append({"power":kind,"passed":good,"style":"standalone-flat-rail-b","visible_bounds":str(visible),"gap_logical":gap,"tap_size_points":str(tap_points),"art_diameter":button.power_diameter()})
+   controls.append({"power":kind,"passed":good,"style":"standalone-flat-rail-b","visible_bounds":str(visible),"gap_logical":gap,"arrow_badge_gap_logical":arrow_badge_gap if kind == "pair_up" else null,"tap_size_points":str(tap_points),"art_diameter":button.power_diameter()})
   rows.append({"device":fixture.name,"bowl_top":bowl_top,"controls":controls})
   stop_audio(game)
   for i in 8: await process_frame

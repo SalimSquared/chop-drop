@@ -74,12 +74,14 @@ func configure_foods ( catalog : ChopCatalog , kind : String ) -> void :
   rail_glyph.mouse_filter = Control.MOUSE_FILTER_IGNORE
   # The original arrow shapes need a gold UI highlight on the navy rail.
   # This material never changes the source assets, spoon, or food textures.
-  if kind in ["pair_up", "scoop_pour"]:
+  if kind in ["pair_up", "scoop_pour", "shake"]:
    var shader := Shader.new()
-   shader.code = "shader_type canvas_item; uniform bool upper_arrow_only = false; varying vec4 ui_tint; void vertex(){ ui_tint = COLOR; } void fragment(){ vec4 art = texture(TEXTURE, UV); if (art.a > 0.0 && art.r < 0.12 && art.g < 0.27 && art.b < 0.45 && (!upper_arrow_only || UV.y < 0.48)) { art.rgb = vec3(1.0, 0.79, 0.29); } COLOR = art * ui_tint; }"
+   shader.code = "shader_type canvas_item; uniform bool upper_arrow_only = false; uniform bool motion_waves_only = false; varying vec4 ui_tint; void vertex(){ ui_tint = COLOR; } void fragment(){ vec4 art = texture(TEXTURE, UV); if (art.a > 0.0 && art.r < 0.12 && art.g < 0.27 && art.b < 0.45 && (!upper_arrow_only || UV.y < 0.48) && (!motion_waves_only || UV.x < 0.24 || UV.x > 0.77)) { art.rgb = vec3(1.0, 0.79, 0.29); } COLOR = art * ui_tint; }"
    var material := ShaderMaterial.new()
    material.shader = shader
    material.set_shader_parameter("upper_arrow_only", kind == "scoop_pour")
+   # Original Shake waves occupy x=2..23 and 78..99; the phone is x=28..73.
+   material.set_shader_parameter("motion_waves_only", kind == "shake")
    rail_glyph.material = material
   add_child(rail_glyph)
   move_child(rail_glyph, 0)
@@ -160,10 +162,13 @@ func _draw ( ) -> void :
 
 func badge_layout ( ) -> Dictionary :
  if flat_power_rail:
-  var center := Vector2(size.x * 0.5 + power_diameter() * 0.43, 17.0)
+  var center := Vector2(size.x * 0.5 + power_diameter() * 0.66, 17.0)
   var value := "Free" if free_practice else str(stock)
   var half_width := 25.0 if value == "Free" else 14.0
-  return {"center":center, "rect":Rect2(center-Vector2(half_width,14),Vector2(half_width*2,29.5)), "font_size":18, "text":value}
+  var font_size := 18
+  while font_size > 10 and get_theme_font("font").get_string_size(value,HORIZONTAL_ALIGNMENT_LEFT,-1,font_size).x > half_width*2-5:
+   font_size -= 1
+  return {"center":center, "rect":Rect2(center-Vector2(half_width,14),Vector2(half_width*2,29.5)), "font_size":font_size, "text":value}
 
 
  var center := Vector2(size.x * 0.5 + power_diameter() * 0.41, 13.0) if reference_shell else size * 0.5 + Vector2(31, -31)
