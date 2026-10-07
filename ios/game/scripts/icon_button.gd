@@ -162,7 +162,7 @@ func _draw ( ) -> void :
 
 func badge_layout ( ) -> Dictionary :
  if flat_power_rail:
-  var center := Vector2(size.x * 0.5 + power_diameter() * 0.66, 17.0)
+  var center := Vector2(size.x * 0.5 + power_diameter() * 0.66, 25.0)
   var value := "Free" if free_practice else str(stock)
   var half_width := 25.0 if value == "Free" else 14.0
   var font_size := 18
@@ -183,14 +183,15 @@ func badge_layout ( ) -> Dictionary :
 func label_layout ( ) -> Dictionary :
  var value : String = { "flick" : "Flick" , "batch" : "Batch" , "two_course" : "Two-course" , "scoop_pour" : "Scoop & Pour" , "pair_up" : "Pair Up" , "shake" : "Shake" } . get ( power_kind , "" )
  if flat_power_rail:
-  var font_size := 20
+  var font_size := 22
   var names: Array = ["Scoop &", "Pour"] if power_kind == "scoop_pour" else [value]
   var lines: Array = []
-  var top := size.y - 52.0
+  var top := size.y - 56.0
+  var caption_center_offset := 11.5 if names.size() == 1 else 0.0
   for i in names.size():
    var width := get_theme_font("font").get_string_size(names[i], HORIZONTAL_ALIGNMENT_LEFT, -1, font_size).x
-   lines.append({"text":names[i], "origin":Vector2((size.x-width)*0.5, top+21.0+i*22.0)})
-  return {"text":value,"font_size":font_size,"lines":lines,"plate":Rect2(4,top,size.x-8,51),"plate_width":size.x-8}
+   lines.append({"text":names[i], "origin":Vector2((size.x-width)*0.5, top+23.0+i*23.0+caption_center_offset)})
+  return {"text":value,"font_size":font_size,"lines":lines,"plate":Rect2(4,top,size.x-8,54),"plate_width":size.x-8}
  if reference_shell:
   var font_size := 20
   var width := get_theme_font("font").get_string_size(value, HORIZONTAL_ALIGNMENT_LEFT, -1, font_size).x
@@ -218,7 +219,7 @@ func presentation_bounds() -> Rect2:
  # Mirrors the complete visible power control: artwork, nameplate and count.
  if flat_power_rail:
   var art := power_diameter()
-  var bounds := Rect2(size.x*0.5-art*0.5-3.0,3,art+6,art+8)
+  var bounds := Rect2(size.x*0.5-art*0.5-3.0,8,art+6,art+10)
   bounds = bounds.merge(label_layout().plate)
   if stock >= 0: bounds = bounds.merge(badge_layout().rect)
   # Selection and keyboard focus are subtle rail accents, not medallions.
@@ -235,7 +236,7 @@ func _draw_flat_power() -> void:
  var unavailable := disabled or (stock == 0 and not free_practice and not power_selected) or interaction_blocked
  var art := power_diameter()
  var scale := art / 96.0
- var center := Vector2(size.x*0.5, 6.0+art*0.5)
+ var center := Vector2(size.x*0.5, 14.0+art*0.5)
  if down and not reduced_motion: center.y += 1.0
  if down or power_selected or has_focus():
   var highlight := StyleBoxFlat.new()
@@ -259,7 +260,7 @@ func _draw_flat_power() -> void:
   miniature_foods[i].modulate = tint
  var label := label_layout()
  for line in label.lines:
-  draw_string(get_theme_font("font"),line.origin,line.text,HORIZONTAL_ALIGNMENT_LEFT,-1,label.font_size,Color("fff4de") if not unavailable else Color("aab7ca"))
+  draw_string(get_theme_font("font"),line.origin,line.text,HORIZONTAL_ALIGNMENT_LEFT,-1,label.font_size,Color("fff8eb") if not unavailable else Color("aab7ca"))
  if power_selected and not unavailable:
   draw_line(Vector2(size.x*0.5-23,size.y-3),Vector2(size.x*0.5+23,size.y-3),Color("ffc94b"),2.0,true)
  if stock >= 0:

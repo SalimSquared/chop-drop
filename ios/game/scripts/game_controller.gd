@@ -534,10 +534,10 @@ func _draw_feedback ( ) -> void :
  if power_buttons.has("flick") and power_buttons.flick.flat_power_rail:
   var rail_top := header_top + header_first_height
   var rail_bottom: float = rail_top + power_buttons.flick.size.y
-  feedback.draw_rect(Rect2(16,rail_top,688,rail_bottom-rail_top),Color("09254b"))
-  feedback.draw_line(Vector2(20,rail_top),Vector2(700,rail_top),Color(0.22,0.64,0.84,0.8),1.25,true)
+  feedback.draw_rect(Rect2(16,rail_top,688,rail_bottom-rail_top),Color("032150"))
+  feedback.draw_line(Vector2(32,rail_top),Vector2(688,rail_top),Color(0.15,0.55,0.78,0.68),1.25,true)
   for divider_x in [188,360,532]:
-   feedback.draw_line(Vector2(divider_x,rail_top+12),Vector2(divider_x,rail_bottom-8),Color(0.22,0.64,0.84,0.55),1.25,true)
+   feedback.draw_line(Vector2(divider_x,rail_top+24),Vector2(divider_x,rail_bottom-10),Color(0.15,0.55,0.78,0.46),1.25,true)
  for x in [ 211 , 356 ] :
   var top : = header_top + maxf ( 0.0 , header_first_height - 112.0 ) * 0.35
   feedback . draw_line ( Vector2 ( x , top + 15 ) , Vector2 ( x , top + 86 ) , Color ( 0.98 , 0.91 , 0.77 , 0.46 ) , 1.25 , true )
