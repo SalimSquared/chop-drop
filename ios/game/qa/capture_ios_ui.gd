@@ -5,6 +5,7 @@ extends Node
 var game
 var checks: Array = []
 var completed := false
+var clearance: Dictionary = {}
 
 func _ready() -> void:
  process_mode = Node.PROCESS_MODE_ALWAYS
@@ -46,6 +47,8 @@ func run_capture() -> void:
  if game == null or not game.has_method("make_snapshot"): state("error:game-unavailable"); return
  await frames(6)
  game.set_physics_process(false)
+ clearance = power_clearance()
+ if not expect(clearance.passed, "Power artwork labels and counts clear the bowl with 44pt minimum touch targets"): return
  if not expect(not game.modal.visible, "Fresh run opens without a modal"): return
  if not await wait_for_capture("initial"): return
  game.options_button.pressed.emit()
@@ -112,8 +115,28 @@ func run_capture() -> void:
  await frames(4)
  if not expect(not game.game_over and not game.modal.visible, "Loss New run returns to a playable tray"): return
  completed = true
- var output := {"checks":checks, "scope":"Controlled UI fixture; renderer and simulator identity evidenced separately; guide pose held, lifecycle notifications simulated; no physical-device QA", "safe_rect":str(game.ui_safe_rect), "ribbon_rect":str(Rect2(game.ribbon.position, game.ribbon.size)), "viewport":str(game.get_viewport_rect())}
+ var output := {"checks":checks, "scope":"Controlled UI fixture; renderer and simulator identity evidenced separately; guide pose held, lifecycle notifications simulated; no physical-device QA", "safe_rect":str(game.ui_safe_rect), "ribbon_rect":str(Rect2(game.ribbon.position, game.ribbon.size)), "viewport":str(game.get_viewport_rect()), "power_clearance":clearance}
  var file := FileAccess.open("user://ios-capture-results.json", FileAccess.WRITE)
  if file: file.store_string(JSON.stringify(output)); file.close()
  print("IOS_CAPTURE_RESULTS ", JSON.stringify(output))
  state("complete:visual-and-interrupted-flows")
+
+func power_clearance() -> Dictionary:
+ var pixel_width := float(DisplayServer.screen_get_size().x)
+ var screen_scale := maxf(1.0, DisplayServer.screen_get_scale())
+ var point_width := pixel_width / screen_scale
+ var points_per_unit: float = point_width / game.get_viewport_rect().size.x
+ var bowl_top := float(game.layout.rear_visual_top_y)
+ var controls: Array = []
+ var passed := true
+ for kind in game.power_buttons:
+  var button = game.power_buttons[kind]
+  var local: Rect2 = button.presentation_bounds()
+  var visible := Rect2(game.hud.position + button.position + local.position, local.size)
+  var hit := Rect2(game.hud.position + button.position, button.size)
+  var gap := bowl_top - visible.end.y
+  var taps: Vector2 = button.size * points_per_unit
+  var good: bool = button.flat_power_rail and gap >= 15.9 and bowl_top - hit.end.y >= 15.9 and taps.x >= 44.0 and taps.y >= 44.0 and game.ui_safe_rect.encloses(visible)
+  passed = passed and good
+  controls.append({"power":kind,"passed":good,"style":"standalone-flat-rail-b","visible_bounds":str(visible),"gap_logical":gap,"tap_size_points":str(taps),"art_diameter":button.power_diameter()})
+ return {"passed":passed,"screen_pixels_width":pixel_width,"screen_scale":screen_scale,"point_width":point_width,"bowl_top":bowl_top,"controls":controls}
