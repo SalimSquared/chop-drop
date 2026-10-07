@@ -10,6 +10,12 @@ jobs:
   simulator:
     runs-on: macos-26-intel
     timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        device: [small, large]
+    env:
+      IOS_CAPTURE_DEVICE: ${{ matrix.device }}
     steps:
       - uses: actions/checkout@v7
         with:
@@ -20,7 +26,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v7
         with:
-          name: chop-drop-ios-visual-review
+          name: chop-drop-ios-power-clearance-${{ matrix.device }}
           path: out/evidence/
           retention-days: 1
           if-no-files-found: warn

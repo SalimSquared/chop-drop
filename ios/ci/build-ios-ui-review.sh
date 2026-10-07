@@ -56,6 +56,7 @@ print('iOS source overlay integrity verified')
 PORTPY
 "$GODOT" --headless --path out/port --script "$ROOT/ios/ci/check_project_settings.gd"
 "$GODOT" --headless --path out/port --script "$ROOT/ios/tests/test_ios_adapters.gd" -- --test-mode
+"$GODOT" --headless --path out/port --script "$ROOT/ios/tests/test_power_clearance.gd" -- --test-mode --economy-test
 "$GODOT" --headless --path out/port --export-pack 'iOS Port Source Proof' "$ROOT/out/ios-source-proof.pck"
 "$GODOT" --headless --path "$TOOLS/blank" --script "$ROOT/ios/ci/verify_port_scripts.gd" -- "$ROOT/out/ios-source-proof.pck" "$ROOT/ios/ci/EXPECTED_FORK_SCRIPT_OUTPUTS.json"
 mkdir -p out/port-settings out/port-packs
@@ -112,12 +113,27 @@ test -d "$APP"
 # Simulator-only ad-hoc signature uses no certificate, key or Apple account.
 codesign --force --sign - "$APP"
 xcrun simctl list devices available --json > out/evidence/simulator-devices.json
+xcrun simctl list devicetypes --json > out/evidence/simulator-device-types.json
+xcrun simctl list runtimes --json > out/evidence/simulator-runtimes.json
 DEVICE="$(python3 - <<'PY'
-import json
-data=json.load(open('out/evidence/simulator-devices.json'))
-items=[d for runtime,devices in data['devices'].items() if 'iOS-26' in runtime for d in devices if d.get('isAvailable') and d['name'].startswith('iPhone')]
-assert items,'No available iOS 26 iPhone simulator'
-print(items[0]['udid'])
+import json,os,subprocess
+items=json.load(open('out/evidence/simulator-devices.json'))['devices']
+mode=os.environ.get('IOS_CAPTURE_DEVICE','large')
+if mode=='small':
+ types=json.load(open('out/evidence/simulator-device-types.json'))['devicetypes']
+ choices=[d for d in types if d['name']=='iPhone SE (3rd generation)'] or [d for d in types if d['name']=='iPhone 13 mini']
+ assert choices,'No supported small iPhone device type is installed'
+ runtimes=json.load(open('out/evidence/simulator-runtimes.json'))['runtimes']
+ available=[r for r in runtimes if r.get('isAvailable') and r['name'].startswith('iOS 26.4')]
+ assert available,'Required iOS 26.4 runtime unavailable'
+ device=choices[0];runtime=available[0]
+ uid=subprocess.check_output(['xcrun','simctl','create','Chop Drop Small iPhone',device['identifier'],runtime['identifier']],text=True).strip()
+else:
+ choices=[(runtime,d) for runtime,devices in items.items() if 'iOS-26-4' in runtime for d in devices if d.get('isAvailable') and d['name']=='iPhone 17 Pro Max']
+ assert choices,'No large iPhone 17 Pro Max simulator is available'
+ runtime,device=choices[0];uid=device['udid']
+json.dump({'scope':mode,'device':device,'runtime':runtime,'udid':uid},open('out/evidence/selected-device.json','w'),indent=2)
+print(uid)
 PY
 )"
 xcrun simctl boot "$DEVICE"
@@ -142,7 +158,7 @@ for stage in initial settings new-run-confirm guide collection-left collection-r
  done
  test "$ready" = 1
  case "$stage" in
-  initial|settings|guide|loss) xcrun simctl io "$DEVICE" screenshot "out/evidence/ios-$stage.png";;
+  initial|settings) xcrun simctl io "$DEVICE" screenshot "out/evidence/ios-$stage.png";;
  esac
  printf '%s' "$stage" > "$(dirname "$STATE_FILE")/ios-capture-command.txt"
 done

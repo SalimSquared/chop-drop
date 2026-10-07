@@ -238,12 +238,13 @@ func _layout_hud ( ) -> void :
  if not hud : return
 
 
- header_top = ui_safe_rect . position . y + maxf ( 0.0 , minf ( 20.0 , - ui_safe_rect . position . y ) )
- var power_height : = float ( responsive_layout . power_row_height ) if board_layout_version == 1 or ui_safe_rect . size . y > 1400 else 128.0
-
-
- power_height = minf ( power_height , maxf ( 112.0 , float ( layout . get ( "rear_visual_top_y" , 224 ) ) - header_top - 96.0 ) )
- header_first_height = maxf ( 96.0 , float ( layout . get ( "rear_visual_top_y" , 224 ) ) - header_top - power_height )
+ # Keep the whole power presentation above the bowl, including labels/counts.
+ # Artwork is compact, while the transparent touch areas remain comfortably large.
+ header_top = ui_safe_rect.position.y
+ header_first_height = 112.0
+ var bowl_top := float(layout.get("rear_visual_top_y", 224))
+ var available := bowl_top - header_top - header_first_height - 16.0
+ var power_height := minf(128.0, maxf(100.0, available))
  var row_shift : = maxf ( 0.0 , header_first_height - 112.0 ) * 0.35
  hud . position = Vector2 ( 0 , header_top )
  brand . position . y = 6 + row_shift
