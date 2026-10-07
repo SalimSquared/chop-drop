@@ -136,7 +136,7 @@ func power_clearance() -> Dictionary:
   var hit := Rect2(game.hud.position + button.position, button.size)
   var gap := bowl_top - visible.end.y
   var taps: Vector2 = button.size * points_per_unit
-  var good: bool = gap >= 15.9 and bowl_top - hit.end.y >= 15.9 and taps.x >= 44.0 and taps.y >= 44.0 and game.ui_safe_rect.encloses(visible)
+  var good: bool = button.flat_power_rail and gap >= 15.9 and bowl_top - hit.end.y >= 15.9 and taps.x >= 44.0 and taps.y >= 44.0 and game.ui_safe_rect.encloses(visible)
   passed = passed and good
-  controls.append({"power":kind,"passed":good,"visible_bounds":str(visible),"gap_logical":gap,"tap_size_points":str(taps),"art_diameter":button.power_diameter()})
+  controls.append({"power":kind,"passed":good,"style":"standalone-flat-rail-b","visible_bounds":str(visible),"gap_logical":gap,"tap_size_points":str(taps),"art_diameter":button.power_diameter()})
  return {"passed":passed,"screen_pixels_width":pixel_width,"screen_scale":screen_scale,"point_width":point_width,"bowl_top":bowl_top,"controls":controls}

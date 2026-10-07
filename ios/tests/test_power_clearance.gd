@@ -5,9 +5,9 @@ var rows: Array = []
 func _initialize() -> void: call_deferred("run_tests")
 func run_tests() -> void:
  var fixtures := [
-  {"name":"iPhone SE-sized portrait", "viewport":Vector2i(720,1281), "safe":Rect2(0,38,720,1243), "offset":95.5, "points_width":375.0},
+  {"name":"iPhone SE actual safe area", "viewport":Vector2i(720,1280), "safe":Rect2(0,0,720,1280), "offset":96.0, "points_width":375.0},
   {"name":"iPhone 17 Pro actual safe area", "viewport":Vector2i(720,1565), "safe":Rect2(0,-31.48168,720,1393.101), "offset":0.0, "points_width":402.0},
-  {"name":"Large iPhone Pro Max portrait", "viewport":Vector2i(720,1565), "safe":Rect2(0,-46,720,1394), "offset":0.0, "points_width":440.0}
+  {"name":"iPhone 17 Pro Max actual safe area", "viewport":Vector2i(720,1564), "safe":Rect2(0,-40.56903,720,1406.946), "offset":0.0, "points_width":440.0}
  ]
  for fixture in fixtures:
   var viewport := SubViewport.new(); viewport.size = fixture.viewport; root.add_child(viewport)
@@ -25,9 +25,9 @@ func run_tests() -> void:
    var hit := Rect2(game.hud.position + button.position, button.size)
    var gap := bowl_top - visible.end.y
    var tap_points: Vector2 = button.size * float(fixture.points_width) / 720.0
-   var good: bool = gap >= 16.0 - 0.01 and bowl_top - hit.end.y >= 16.0 - 0.01 and tap_points.x >= 44 and tap_points.y >= 44 and fixture.safe.encloses(visible)
+   var good: bool = button.flat_power_rail and gap >= 16.0 - 0.01 and bowl_top - hit.end.y >= 16.0 - 0.01 and tap_points.x >= 44 and tap_points.y >= 44 and fixture.safe.encloses(visible)
    if not good: failures += 1
-   controls.append({"power":kind,"passed":good,"visible_bounds":str(visible),"gap_logical":gap,"tap_size_points":str(tap_points),"art_diameter":button.power_diameter()})
+   controls.append({"power":kind,"passed":good,"style":"standalone-flat-rail-b","visible_bounds":str(visible),"gap_logical":gap,"tap_size_points":str(tap_points),"art_diameter":button.power_diameter()})
   rows.append({"device":fixture.name,"bowl_top":bowl_top,"controls":controls})
   stop_audio(game)
   for i in 8: await process_frame

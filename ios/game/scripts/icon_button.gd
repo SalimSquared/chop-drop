@@ -12,6 +12,8 @@ var inactive_shell : Texture2D
 var nameplate : StyleBoxFlat
 var compact : = false
 var reference_shell : = false
+var flat_power_rail := false
+var rail_glyph: TextureRect
 var free_practice : = false :
  set ( value ) :
   if free_practice == value : return
@@ -64,12 +66,32 @@ func configure_foods ( catalog : ChopCatalog , kind : String ) -> void :
   food . setup ( catalog , tier , 24.0 if reference_shell else 14.0 if kind != "shake" else 12.0 )
   add_child ( food )
   miniature_foods . append ( food )
+ if flat_power_rail:
+  rail_glyph = TextureRect.new()
+  rail_glyph.texture = glyph
+  rail_glyph.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+  rail_glyph.stretch_mode = TextureRect.STRETCH_SCALE
+  rail_glyph.mouse_filter = Control.MOUSE_FILTER_IGNORE
+  # The original arrow shapes need a gold UI highlight on the navy rail.
+  # This material never changes the source assets, spoon, or food textures.
+  if kind in ["pair_up", "scoop_pour"]:
+   var shader := Shader.new()
+   shader.code = "shader_type canvas_item; uniform bool upper_arrow_only = false; varying vec4 ui_tint; void vertex(){ ui_tint = COLOR; } void fragment(){ vec4 art = texture(TEXTURE, UV); if (art.a > 0.0 && art.r < 0.12 && art.g < 0.27 && art.b < 0.45 && (!upper_arrow_only || UV.y < 0.48)) { art.rgb = vec3(1.0, 0.79, 0.29); } COLOR = art * ui_tint; }"
+   var material := ShaderMaterial.new()
+   material.shader = shader
+   material.set_shader_parameter("upper_arrow_only", kind == "scoop_pour")
+   rail_glyph.material = material
+  add_child(rail_glyph)
+  move_child(rail_glyph, 0)
 
 func set_glyph ( kind : String ) -> void :
  glyph = load ( "res://assets/ui/%s.svg" % kind )
  queue_redraw ( )
 
 func _draw ( ) -> void :
+ if flat_power_rail:
+  _draw_flat_power()
+  return
  var down : = is_pressed ( ) or touch_down
  var artwork_scale : = POWER_ART_SCALE if reference_shell and not power_kind . is_empty ( ) else 1.0
 
@@ -137,6 +159,11 @@ func _draw ( ) -> void :
   draw_string ( font , badge + Vector2 ( - font . get_string_size ( value , HORIZONTAL_ALIGNMENT_LEFT , -1 , font_size ) . x * 0.5 , font_size * 0.33 ) , value , HORIZONTAL_ALIGNMENT_LEFT , -1 , font_size , Color ( "17335b" ) )
 
 func badge_layout ( ) -> Dictionary :
+ if flat_power_rail:
+  var center := Vector2(size.x * 0.5 + power_diameter() * 0.43, 17.0)
+  var value := "Free" if free_practice else str(stock)
+  var half_width := 25.0 if value == "Free" else 14.0
+  return {"center":center, "rect":Rect2(center-Vector2(half_width,14),Vector2(half_width*2,29.5)), "font_size":18, "text":value}
 
 
  var center := Vector2(size.x * 0.5 + power_diameter() * 0.41, 13.0) if reference_shell else size * 0.5 + Vector2(31, -31)
@@ -150,6 +177,15 @@ func badge_layout ( ) -> Dictionary :
 
 func label_layout ( ) -> Dictionary :
  var value : String = { "flick" : "Flick" , "batch" : "Batch" , "two_course" : "Two-course" , "scoop_pour" : "Scoop & Pour" , "pair_up" : "Pair Up" , "shake" : "Shake" } . get ( power_kind , "" )
+ if flat_power_rail:
+  var font_size := 20
+  var names: Array = ["Scoop &", "Pour"] if power_kind == "scoop_pour" else [value]
+  var lines: Array = []
+  var top := size.y - 52.0
+  for i in names.size():
+   var width := get_theme_font("font").get_string_size(names[i], HORIZONTAL_ALIGNMENT_LEFT, -1, font_size).x
+   lines.append({"text":names[i], "origin":Vector2((size.x-width)*0.5, top+21.0+i*22.0)})
+  return {"text":value,"font_size":font_size,"lines":lines,"plate":Rect2(4,top,size.x-8,51),"plate_width":size.x-8}
  if reference_shell:
   var font_size := 20
   var width := get_theme_font("font").get_string_size(value, HORIZONTAL_ALIGNMENT_LEFT, -1, font_size).x
@@ -170,13 +206,62 @@ func label_layout ( ) -> Dictionary :
  return { "text" : value , "font_size" : font_size , "origin" : Vector2 ( center . x - width * 0.5 , center . y + baseline ) , "width" : width , "plate_width" : maxf ( 68 , width + 12 ) }
 
 func power_diameter() -> float:
+ if flat_power_rail: return minf(100.0, maxf(64.0, size.y - 60.0))
  return minf(96.0, maxf(68.0, size.y - 31.0))
 
 func presentation_bounds() -> Rect2:
  # Mirrors the complete visible power control: artwork, nameplate and count.
+ if flat_power_rail:
+  var art := power_diameter()
+  var bounds := Rect2(size.x*0.5-art*0.5-3.0,3,art+6,art+8)
+  bounds = bounds.merge(label_layout().plate)
+  if stock >= 0: bounds = bounds.merge(badge_layout().rect)
+  # Selection and keyboard focus are subtle rail accents, not medallions.
+  return bounds.merge(Rect2(8,4,size.x-16,size.y-6))
  if not reference_shell: return Rect2(Vector2.ZERO, size)
  var diameter := power_diameter()
  var bounds := Rect2(size.x * 0.5 - diameter * 0.5, 2, diameter, diameter + 2)
  bounds = bounds.merge(label_layout().plate)
  if stock >= 0: bounds = bounds.merge(badge_layout().rect)
  return bounds
+
+func _draw_flat_power() -> void:
+ var down := is_pressed() or touch_down
+ var unavailable := disabled or (stock == 0 and not free_practice and not power_selected) or interaction_blocked
+ var art := power_diameter()
+ var scale := art / 96.0
+ var center := Vector2(size.x*0.5, 6.0+art*0.5)
+ if down and not reduced_motion: center.y += 1.0
+ if down or power_selected or has_focus():
+  var highlight := StyleBoxFlat.new()
+  highlight.bg_color = Color(0.08,0.24,0.40,0.38 if not unavailable else 0.12)
+  highlight.set_corner_radius_all(8)
+  if has_focus():
+   highlight.border_color = Color("f5c56b")
+   highlight.set_border_width_all(1)
+  draw_style_box(highlight,Rect2(8,4,size.x-16,size.y-8))
+ var icon_center := center - Vector2(0,11)*scale if power_kind != "shake" else center
+ if power_kind == "shake": icon_center += Vector2(-0.0081,0.0161)*art
+ var tint := Color(1,1,1,0.48 if unavailable else 1.0)
+ if rail_glyph:
+  rail_glyph.position = icon_center - Vector2.ONE*art*0.5
+  rail_glyph.size = Vector2.ONE*art
+  rail_glyph.modulate = tint
+ for i in miniature_foods.size():
+  var offset := Vector2(25,20) if power_kind == "flick" else Vector2(23,5) if power_kind == "scoop_pour" else Vector2(-22 if i == 0 else 22,22)
+  miniature_foods[i].position = icon_center + offset*scale
+  miniature_foods[i].scale = Vector2.ONE*scale
+  miniature_foods[i].modulate = tint
+ var label := label_layout()
+ for line in label.lines:
+  draw_string(get_theme_font("font"),line.origin,line.text,HORIZONTAL_ALIGNMENT_LEFT,-1,label.font_size,Color("fff4de") if not unavailable else Color("aab7ca"))
+ if power_selected and not unavailable:
+  draw_line(Vector2(size.x*0.5-23,size.y-3),Vector2(size.x*0.5+23,size.y-3),Color("ffc94b"),2.0,true)
+ if stock >= 0:
+  var badge := badge_layout()
+  draw_circle(badge.center+Vector2(0,1.5),14,Color(0.01,0.04,0.12,0.65))
+  draw_circle(badge.center,14,Color("fff1d1") if not unavailable else Color("d2d8dd"))
+  draw_arc(badge.center,14,0,TAU,40,Color("e8bd70"),1.0,true)
+  var font := get_theme_font("font")
+  var width := font.get_string_size(badge.text,HORIZONTAL_ALIGNMENT_LEFT,-1,badge.font_size).x
+  draw_string(font,badge.center+Vector2(-width*0.5,6),badge.text,HORIZONTAL_ALIGNMENT_LEFT,-1,badge.font_size,Color("0d2b52"))

@@ -238,13 +238,14 @@ func _layout_hud ( ) -> void :
  if not hud : return
 
 
- # Keep the whole power presentation above the bowl, including labels/counts.
- # Artwork is compact, while the transparent touch areas remain comfortably large.
+ # Approved concept B: a flat divided rail with standalone illustrations.
+ # Keep its complete artwork, two-line names and counts clear of the gold bowl.
  header_top = ui_safe_rect.position.y
- header_first_height = 112.0
+ header_first_height = 104.0
+ brand.size.y = 95.0
  var bowl_top := float(layout.get("rear_visual_top_y", 224))
  var available := bowl_top - header_top - header_first_height - 16.0
- var power_height := minf(128.0, maxf(100.0, available))
+ var power_height := minf(176.0, maxf(124.0, available))
  var row_shift : = maxf ( 0.0 , header_first_height - 112.0 ) * 0.35
  hud . position = Vector2 ( 0 , header_top )
  brand . position . y = 6 + row_shift
@@ -259,6 +260,10 @@ func _layout_hud ( ) -> void :
  options_button . position . y = row_shift
  for key in power_buttons :
   power_buttons [ key ] . position . y = header_first_height
+  var column: int = ["flick","scoop_pour","pair_up","shake"].find(key)
+  if column >= 0 and power_buttons[key].flat_power_rail:
+   power_buttons[key].position.x = 16.0 + column*172.0
+   power_buttons[key].size.x = 172.0
   power_buttons [ key ] . size . y = power_height
   power_buttons [ key ] . queue_redraw ( )
  hint_label . position . y = minf ( ui_safe_rect . end . y - 48 , float ( layout . tray_floor_y ) + 190 )
@@ -456,6 +461,7 @@ func _build_ui ( ) -> void :
   var hit_size : Array = visual_layout . get ( "power_hit_size" , [ 100 , 100 ] ) if catalog . prototype_powers else [ 100 , 100 ]
   power_buttons [ key ] = _icon_button ( key , names [ i ] , Rect2 ( Vector2 ( origin [ 0 ] , origin [ 1 ] ) , Vector2 ( hit_size [ 0 ] , hit_size [ 1 ] ) ) , func ( ) : request_power ( key ) )
   power_buttons [ key ] . reference_shell = catalog . prototype_powers and bool ( visual_layout . get ( "approved_shell" , false ) )
+  power_buttons [ key ] . flat_power_rail = catalog.prototype_powers and key in ["flick","scoop_pour","pair_up","shake"]
   if catalog . prototype_powers : power_buttons [ key ] . configure_foods ( catalog , key )
  var restart_at : Array = visual_layout . restart_origin
  var sound_at : Array = visual_layout . sound_origin
@@ -525,6 +531,13 @@ func _build_ui ( ) -> void :
 
 func _draw_feedback ( ) -> void :
  if not catalog : return
+ if power_buttons.has("flick") and power_buttons.flick.flat_power_rail:
+  var rail_top := header_top + header_first_height
+  var rail_bottom: float = rail_top + power_buttons.flick.size.y
+  feedback.draw_rect(Rect2(16,rail_top,688,rail_bottom-rail_top),Color("09254b"))
+  feedback.draw_line(Vector2(20,rail_top),Vector2(700,rail_top),Color(0.22,0.64,0.84,0.8),1.25,true)
+  for divider_x in [188,360,532]:
+   feedback.draw_line(Vector2(divider_x,rail_top+12),Vector2(divider_x,rail_bottom-8),Color(0.22,0.64,0.84,0.55),1.25,true)
  for x in [ 211 , 356 ] :
   var top : = header_top + maxf ( 0.0 , header_first_height - 112.0 ) * 0.35
   feedback . draw_line ( Vector2 ( x , top + 15 ) , Vector2 ( x , top + 86 ) , Color ( 0.98 , 0.91 , 0.77 , 0.46 ) , 1.25 , true )

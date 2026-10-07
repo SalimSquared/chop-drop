@@ -158,7 +158,7 @@ for stage in initial settings new-run-confirm guide collection-left collection-r
  done
  test "$ready" = 1
  case "$stage" in
-  initial|settings) xcrun simctl io "$DEVICE" screenshot "out/evidence/ios-$stage.png";;
+  initial|settings|guide|loss) xcrun simctl io "$DEVICE" screenshot "out/evidence/ios-$stage.png";;
  esac
  printf '%s' "$stage" > "$(dirname "$STATE_FILE")/ios-capture-command.txt"
 done
